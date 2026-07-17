@@ -1,0 +1,557 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, -apple-system, sans-serif;
+  --bg: #0e0f13;
+  --panel: #16171d;
+  --line: #262832;
+  --text: #e8e8ea;
+  --dim: #8b8d98;
+  --accent: #ff7a2f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  overflow: hidden;
+}
+
+.app {
+  display: grid;
+  /* Ancho fijo para la barra, no porcentaje: los sellos tienen un tamaño mínimo
+     legible y un % los estrujaría en pantallas pequeñas. La cámara toma el resto. */
+  grid-template-columns: 1fr 360px;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Sin esto los hijos del grid se estiran con su contenido (min-height: auto es
+   el defecto) y la lista arrastra la altura de la ventana a miles de píxeles. */
+.app > * {
+  min-height: 0;
+}
+
+/* --- cámara --- */
+
+.stage {
+  position: relative;
+  background: #000;
+  overflow: hidden;
+}
+
+.stage__video,
+.overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  /* Espejo sólo en presentación: al modelo se le pasa el frame sin espejar,
+     o MediaPipe invierte las etiquetas de handedness. */
+  transform: scaleX(-1);
+}
+
+.stage__video {
+  /* `cover` recorta en vez de dejar bandas: el alto manda. */
+  object-fit: cover;
+}
+
+.overlay {
+  pointer-events: none;
+}
+
+.stage__notice {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--dim);
+  font-size: 0.9rem;
+}
+
+.stage__fps {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  background: #0009;
+  color: var(--dim);
+  font-size: 0.7rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* --- entrenamiento --- */
+
+.stage__train {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: #0009;
+  color: var(--dim);
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.stage__train:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.train {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 310px;
+  max-height: calc(100% - 1.5rem);
+  overflow-y: auto;
+  padding: 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: #12131af2;
+  font-size: 0.8rem;
+}
+
+.train__head {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  margin-bottom: 0.7rem;
+}
+
+.train__sub {
+  color: var(--dim);
+  font-size: 0.7rem;
+}
+
+.train__hud {
+  margin-bottom: 0.7rem;
+  padding: 0.6rem;
+  border-radius: 6px;
+  background: #ff7a2f22;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.train__big {
+  font-size: 1.7rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+
+.train__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+
+.train__cell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.train__cell:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.train__cell:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.train__cell--ok {
+  border-color: #2f6b46;
+}
+
+.train__cell img {
+  width: 100%;
+  border-radius: 3px;
+  background: #fff;
+}
+
+.train__name {
+  font-size: 0.6rem;
+}
+
+.train__n {
+  color: var(--dim);
+  font-size: 0.6rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.train__bar {
+  width: 100%;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--line);
+}
+
+.train__bar > span {
+  display: block;
+  height: 100%;
+  border-radius: 1px;
+  background: var(--accent);
+}
+
+.train__null {
+  width: 100%;
+  margin-top: 6px;
+  padding: 0.45rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.72rem;
+  cursor: pointer;
+}
+
+.train__null:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.train__null--ok {
+  border-color: #2f6b46;
+}
+
+.train__hint {
+  margin: 0.4rem 0 0;
+  color: var(--dim);
+  font-size: 0.65rem;
+  line-height: 1.4;
+}
+
+.train__actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 0.7rem;
+}
+
+.train__go {
+  flex: 1;
+  padding: 0.45rem;
+  border: 0;
+  border-radius: 5px;
+  background: var(--accent);
+  color: #1a0d05;
+  font: inherit;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.train__go:disabled {
+  background: #3a3a3f;
+  color: var(--dim);
+  cursor: default;
+}
+
+.train__clear {
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: none;
+  color: var(--dim);
+  font: inherit;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+/* --- guía de sellos sobre la cámara --- */
+
+.guide {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background: #000000b8;
+  backdrop-filter: blur(3px);
+}
+
+.guide__panel {
+  max-width: 100%;
+  max-height: 100%;
+  overflow-y: auto;
+  padding: 1.1rem 1.3rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #12131aee;
+}
+
+.guide__head {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.guide__title {
+  font-size: 1.1rem;
+}
+
+.guide__kanji {
+  margin-top: 0.15rem;
+  color: var(--dim);
+  font-size: 0.85rem;
+}
+
+.guide__close {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: none;
+  color: var(--dim);
+  cursor: pointer;
+}
+
+.guide__close:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.guide__seals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guide__seal {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.4rem;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+
+.guide__seal--focus {
+  border-color: var(--accent);
+  background: #ff7a2f1a;
+}
+
+.guide__seal img {
+  width: 104px;
+  height: 110px;
+  border-radius: 4px;
+  background: #fff;
+  object-fit: cover;
+}
+
+.guide__step {
+  position: absolute;
+  top: 0.15rem;
+  left: 0.3rem;
+  color: var(--dim);
+  font-size: 0.65rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.guide__label {
+  font-size: 0.78rem;
+}
+
+.guide__note {
+  margin: 1rem 0 0;
+  color: var(--dim);
+  font-size: 0.75rem;
+}
+
+/* --- catálogo --- */
+
+.catalog {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-left: 1px solid var(--line);
+  background: var(--panel);
+}
+
+.catalog__controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0.6rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.catalog__search,
+.catalog__filter {
+  width: 100%;
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.8rem;
+}
+
+.catalog__search:focus,
+.catalog__filter:focus {
+  outline: 1px solid var(--accent);
+}
+
+.catalog__count {
+  color: var(--dim);
+  font-size: 0.68rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.catalog__scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.catalog__list {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.jutsu {
+  display: flex;
+  gap: 0.6rem;
+  padding: 0.7rem 0.7rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.jutsu--hi {
+  background: #ff7a2f1a;
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+
+.jutsu__img {
+  flex: none;
+  width: 76px;
+  height: 58px;
+  border-radius: 3px;
+  object-fit: cover;
+  background: #000;
+}
+
+.jutsu__img--none {
+  background: repeating-linear-gradient(45deg, #1c1e26, #1c1e26 4px, #22242e 4px, #22242e 8px);
+}
+
+.jutsu__body {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.jutsu__name {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.86rem;
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+}
+
+.jutsu__name:hover {
+  color: var(--accent);
+}
+
+.jutsu__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.chip {
+  padding: 0.05rem 0.3rem;
+  border-radius: 3px;
+  background: #2a2d38;
+  color: var(--dim);
+  font-size: 0.6rem;
+  white-space: nowrap;
+}
+
+.chip--off {
+  background: transparent;
+  border: 1px solid var(--line);
+}
+
+.chip--fire { background: #4a1f14; color: #ff9b6a; }
+.chip--water { background: #123243; color: #6fc7ea; }
+.chip--earth { background: #3a2c17; color: #d4ac6a; }
+.chip--wind { background: #14361f; color: #7ddba0; }
+.chip--lightning { background: #3d3612; color: #e8d24a; }
+.chip--yin { background: #2a1c3d; color: #b48ae0; }
+.chip--yang { background: #3d3416; color: #e5cd6d; }
+.chip--wood { background: #1c3319; color: #86c97a; }
+.chip--ice { background: #16323c; color: #8fdaea; }
+.chip--lava { background: #45200f; color: #ff8b52; }
+.chip--crystal { background: #2b2740; color: #a8a2e8; }
+
+.jutsu__seals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+.jutsu__seal {
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  background: none;
+  line-height: 0;
+  cursor: pointer;
+}
+
+.jutsu__seal:hover {
+  border-color: var(--accent);
+}
+
+.jutsu__seal img {
+  display: block;
+  width: 38px;
+  height: 40px;
+  border-radius: 2px;
+  background: #fff;
+  object-fit: cover;
+}
+
+.catalog__attrib {
+  padding: 0.5rem 0.6rem;
+  border-top: 1px solid var(--line);
+  color: var(--dim);
+  font-size: 0.6rem;
+  line-height: 1.4;
+}
+
+.catalog__attrib a {
+  color: var(--dim);
+}

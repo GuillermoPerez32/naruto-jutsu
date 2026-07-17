@@ -1,0 +1,2663 @@
+# Páginas de Category:Jutsu descartadas (2660 de 3026).
+# Regenerar con: node scripts/scrape-fandom.mjs
+
+alternativa ambigua: "Clone seal or Tiger or Horse"	Shadow Clone Technique
+alternativa ambigua: "Dog or Ram"	Earth Release: Earth-Style Wall
+alternativa ambigua: "Hands clapped or Rabbit"	Wind Release: Great Balloon
+alternativa ambigua: "Hands spread in front with palms out or Snake"	Water Prison Technique
+alternativa ambigua: "Hare or Snake"	Fire Release: Soaring Flame Bullet Technique
+alternativa ambigua: "Horse or Rat"	Dark Release: Inhaling Maw
+alternativa ambigua: "Mirrored Ram or Ram"	Black Receiver
+alternativa ambigua: "Monkey or Dog"	Earth Release: Rock Gun Technique
+alternativa ambigua: "Monkey or Hare"	Peacock Wisdom Queen
+alternativa ambigua: "Monkey or Monkey"	Chidori
+alternativa ambigua: "Seal of Confrontation or Hands clapped together"	Water Release: Imminent Danger
+alternativa ambigua: "Seal of Confrontation or Ox"	Hiding in Mist Technique
+alternativa ambigua: "Seal of Confrontation or Ram"	Earth Release: Fist Rock Technique
+alternativa ambigua: "Snake or Ram"	Wood Release Secret Technique: Nativity of a World of Trees
+alternativa ambigua: "Technique specific seal or Snake"	Wood Release: Wood Dragon Technique
+alternativa ambigua: "Tiger or Dog"	Water Release: Rising Water Slicer
+alternativa ambigua: "Tiger or Snake"	Earth Release: Earth Flow Wave
+alternativa ambigua: "Tiger or Technique specific seal"	Fire Release: Fire Dragon Bullet
+alternativa ambigua: "Tiger or Technique specific seal"	Fire Release: Flame Bullet
+no-zodiaco: "Both palms on ground"	Summoning: Toad Mouth Bind
+no-zodiaco: "Clap Hands Together"	Water Release: Great Shark Bullet Technique
+no-zodiaco: "Clap Hands Together"	Wind Release: Gale Palm
+no-zodiaco: "Clap Hands"	Dead Demon Consuming Seal
+no-zodiaco: "Clap Hands"	Multiple Phantom Shuriken
+no-zodiaco: "Clap Hands"	Quicksand Waterfall Flow
+no-zodiaco: "Clap Hands"	Sage Art: Five Fire Gods' Fan of Flames
+no-zodiaco: "Clap Hands"	True: Chibaku Tensei
+no-zodiaco: "Clap hands together"	Dark Sealing Method
+no-zodiaco: "Clap hands together"	Four Black Fogs Formation
+no-zodiaco: "Clap hands together"	Sage Art: Goemon
+no-zodiaco: "Clap hands together"	Sage Art: Wind Release Dust Cloud
+no-zodiaco: "Clap hands together"	Wood Release: Hotei Technique
+no-zodiaco: "Clap hands"	Cat Genjutsu
+no-zodiaco: "Clap hands"	Chibaku Tensei
+no-zodiaco: "Clap hands"	God: Nativity of a World of Trees
+no-zodiaco: "Clap hands"	Hiden: Hiding in Scale Powder Technique
+no-zodiaco: "Clap hands"	Lightning Release: Snake Lightning
+no-zodiaco: "Clap hands"	Sage Art: Frog Call
+no-zodiaco: "Clap hands"	Summoning: Impure World Reincarnation
+no-zodiaco: "Clap hands"	Ultimately Hard Absolute Attack: Sand Waterfall Spear Interment
+no-zodiaco: "Clap hands"	Uzumaki Sealing Technique
+no-zodiaco: "Clap hands"	Water Release: Water Colliding Wave
+no-zodiaco: "Claps hands"	Four Violet Flames Formation
+no-zodiaco: "Clone seal"	Multiple Shadow Clone Technique
+no-zodiaco: "Clone seal"	Multiple Wood Release Clone Technique
+no-zodiaco: "Clone seal"	Water Release: Four Sharks Rain
+no-zodiaco: "Clone seal"	Water Release: Water Shark Bullet Technique
+no-zodiaco: "Cross arms"	Twin Rising Dragons
+no-zodiaco: "Hands Clapped"	Barrier Releasing Technique
+no-zodiaco: "Hands clap"	Water Release: Water Severing Wave
+no-zodiaco: "Hands clapped together"	Crystal Release: Jade Crystal Hexagonal Pillars
+no-zodiaco: "Hands clapped together"	Earth Release: Dust Storm
+no-zodiaco: "Hands clapped together"	Wind Release: Obscuring Paper
+no-zodiaco: "Hands clapped"	Lightning Release: Heavenly Formation Lightning
+no-zodiaco: "Hands clapped"	Sealing Technique: Three Directions Seal
+no-zodiaco: "Hatsu"	Shrine Seal
+no-zodiaco: "Min"	Shrine Seal: Release
+no-zodiaco: "Mirrored Ram"	Sage Art: Yin Release Lightning Dispatch
+no-zodiaco: "Mirrored Ram"	Sealing Technique: Frog Suppression
+no-zodiaco: "Mirrored Ram"	Six Paths Ten-Tails Coffin Seal
+no-zodiaco: "Mirrored Ram"	Summoning: Demonic Statue of the Outer Path
+no-zodiaco: "Mirrored Ram"	Will Materialisation
+no-zodiaco: "Modified Ox"	Mystical Palm Technique
+no-zodiaco: "Open Hands"	Crystal Release: Jade Crystal Mirror
+no-zodiaco: "Palms out"	Ankorodō Hiden Ninjutsu: Mochi Release: Infinite Dumplings
+no-zodiaco: "Palms slam the ground"	Earth Release: Rock Collapse
+no-zodiaco: "Pointer finger extended"	Character Bind Technique
+no-zodiaco: "Put both hand palms together then slam one hand on the water's surface"	Water Release: Five Feeding Sharks
+no-zodiaco: "Ram + Snake + Bird Simultaneously"	Tengai Shinsei
+no-zodiaco: "Reverse Ram"	Combination Transformation
+no-zodiaco: "Seal of Confrontation with each hand"	Sealing Release Technique
+no-zodiaco: "Seal of Confrontation"	Armageddon Countdown Clock
+no-zodiaco: "Seal of Confrontation"	Armour-Eater
+no-zodiaco: "Seal of Confrontation"	Cocoon
+no-zodiaco: "Seal of Confrontation"	Crystal: Giant Hexagonal Shuriken
+no-zodiaco: "Seal of Confrontation"	Dance of the Crescent Moon
+no-zodiaco: "Seal of Confrontation"	Dragon Life Reincarnation
+no-zodiaco: "Seal of Confrontation"	Flying Thunder Formation Technique
+no-zodiaco: "Seal of Confrontation"	Hidden Doorway Technique
+no-zodiaco: "Seal of Confrontation"	Hiding in Cloth Technique
+no-zodiaco: "Seal of Confrontation"	Ice Release: Frozen Capturing Field
+no-zodiaco: "Seal of Confrontation"	Ink Creation
+no-zodiaco: "Seal of Confrontation"	Mutually Multiplying Explosive Tags
+no-zodiaco: "Seal of Confrontation"	Spiralling Strife Spheres
+no-zodiaco: "Seal of Confrontation"	Super Beast Imitating Drawing
+no-zodiaco: "Seal of Confrontation"	Water Release: A Thousand Feeding Sharks
+no-zodiaco: "Seal of Confrontation"	Water Release: Hiding in Drizzle Technique
+no-zodiaco: "Seal of Confrontation"	Winding Smoke Technique
+no-zodiaco: "Slam hand on ground"	Earth Release: Earth Wave Technique
+no-zodiaco: "Slam hand on the ground"	Earth Release: Tracking Projectiles Technique
+no-zodiaco: "Slam hand on the ground"	Summoning: Rainwater Gate
+no-zodiaco: "Slam hands on ground"	Earth Release Barrier: Earth Prison Dome of Magnificent Nothingness
+no-zodiaco: "Slam hands on the ground"	Earth Release: Flying Thrown Stones
+no-zodiaco: "Slam hands on the ground"	Earth Release: Sandwich Technique
+no-zodiaco: "Special Seal"	Multi-Size Technique
+no-zodiaco: "Technique Specific Hand Seal"	Flying Thunder God: Guiding Thunder
+no-zodiaco: "Technique Specific Seal"	Six Red Yang Formation
+no-zodiaco: "Technique specific hand seal"	Crystal Release: Crystal Encampment Wall
+no-zodiaco: "Technique specific hand seal"	Demonic Illusion: Flower Mist
+no-zodiaco: "Technique specific hand seal"	Demonic Mirroring Ice Crystals
+no-zodiaco: "Technique specific hand seal"	Hyūga Main Family's Juinjutsu
+no-zodiaco: "Technique specific hand seal"	Ice Release: Tearing Dragon Fierce Tiger
+no-zodiaco: "Technique specific hand seal"	Mind Body Disturbance Technique
+no-zodiaco: "Technique specific hand seal"	Mind Body Switch Technique
+no-zodiaco: "Technique specific hand seal"	Twin Snakes Mutual Death Technique
+no-zodiaco: "Technique specific hand seal"	Water Release: Water Dragon Biting Explosion
+no-zodiaco: "Technique specific hand seal"	Welcoming Approach: Thousand-Armed Murder
+no-zodiaco: "Technique specific hand seals"	Blasting Ice Crystal
+no-zodiaco: "Technique specific hand seals"	Crystal Release: Crystal Imprisonment Wave
+no-zodiaco: "Technique specific hand seals"	Flight of the Obliterating Water
+no-zodiaco: "Technique specific hand seals"	Moon Shadow Technique
+no-zodiaco: "Technique specific hand seals"	Shadow Mirror Body Changing Method
+no-zodiaco: "Technique specific hand seals"	Thousand Flying Water Needles of Death
+no-zodiaco: "Technique specific hand sign"	Mysterious Peacock Method
+no-zodiaco: "Technique specific seal"	Chakra Lock-On
+no-zodiaco: "Technique specific seal"	Earth Release: Bedrock Coffin
+no-zodiaco: "Technique specific seal"	Earth Release: Earth and Stone Bamboo Shoot
+no-zodiaco: "Technique specific seal"	Earth Release: Gravel
+no-zodiaco: "Technique specific seal"	Earth Release: Tearing Earth Turning Palm
+no-zodiaco: "Technique specific seal"	Fire Escape Technique
+no-zodiaco: "Technique specific seal"	Fire Sealing Method
+no-zodiaco: "Technique specific seal"	Insect Deception Technique
+no-zodiaco: "Technique specific seal"	Mind Body Transmission Formation
+no-zodiaco: "Technique specific seal"	Ninja Art: Infinite Sea Watchtower
+no-zodiaco: "Technique specific seal"	Ninja Art: Profusion of Flowers
+no-zodiaco: "Technique specific seal"	Sand Cloak Technique
+no-zodiaco: "Technique specific seal"	Sandstorm Technique
+no-zodiaco: "Technique specific seal"	Secret Technique: Mouth Seal Technique
+no-zodiaco: "Technique specific seal"	Storm Release: Thunder Cloud Inner Wave
+no-zodiaco: "Technique specific seals"	Daytime Tiger
+no-zodiaco: "Technique-specific hand seal"	Puppet Imitation Technique
+no-zodiaco: "Technique-specific seal"	Cursed Sand Puppet Technique
+no-zodiaco: "Technique-specific seal"	Five Elements Seal
+no-zodiaco: "Upside down Tiger"	Rock Avalanche
+no-zodiaco: "Yang Water"	Water Release: Water Dragon Bullet Technique
+no-zodiaco: "hand slams ground"	Earth Release: Rock Trail
+no-zodiaco: "hands clapped."	Curse Mandala
+no-zodiaco: "place hands on ground"	Water Release: Stormy Blockade
+none	Sensing Technique
+sin campo	10 Hit Combo
+sin campo	100 Metre Punch
+sin campo	100% Single Punch
+sin campo	1000 Metre Punch
+sin campo	16 Hit Combo
+sin campo	Absolute: Fang Passing Fang
+sin campo	Absorption Sphere
+sin campo	Accelerated Armed Revolving Heaven
+sin campo	Acid Permeation
+sin campo	Acidic Sludge
+sin campo	Acrobat
+sin campo	Adamantine Power: Acala
+sin campo	Adamantine Prison Wall
+sin campo	Adamantine Seal: Monkey Yang Suppression
+sin campo	Adamantine Sealing Chains
+sin campo	Adamantine Sealing Chains: Spiral Formation
+sin campo	Adamantine Technique: Cranium Crusher
+sin campo	Aerobatic Strike
+sin campo	Afterglow
+sin campo	Agonizing Thorn Technique (Simply Put a Kanchō)
+sin campo	Air Gold Dust Protective Wall
+sin campo	Air Lightning Bullet
+sin campo	Air Lightning Strike
+sin campo	Air Raid Shot
+sin campo	Air Sand Protective Wall
+sin campo	Akuta
+sin campo	Alder
+sin campo	All Directions Shuriken
+sin campo	All Weapons Above Heaven
+sin campo	All is Suffering
+sin campo	All-Killing Ash Bones
+sin campo	Allied Shinobi Forces Technique
+sin campo	Almighty Sakura
+sin campo	Altering Terrain Technique
+sin campo	Amanohabaya
+sin campo	Amaterasu
+sin campo	Amaterasu: Dual Layer
+sin campo	Amaterasu: Flame Wrapping Fire
+sin campo	Amaterasu: Lingering Fire
+sin campo	Amaterasu: Wailing Sky
+sin campo	Ame no Ohabari
+sin campo	Amenomihashira
+sin campo	Amenominaka
+sin campo	Amenosubaruboshinomikoto
+sin campo	Amenosubaruboshinomikoto: Gyokkō
+sin campo	Amenosubaruboshinomikoto: Ryūgū
+sin campo	Amenotejikara
+sin campo	Amenotejikara: Chidori
+sin campo	Amenotejikara: Instant
+sin campo	Amplification Summoning Technique
+sin campo	Amputation Punishment
+sin campo	Anger of the Sky and the Cherry Blossom and the Earth
+sin campo	Animal Cursed Seal
+sin campo	Animal Path
+sin campo	Annihilation
+sin campo	Anātman
+sin campo	Apricot Blossom Droop
+sin campo	Aqua Shoot
+sin campo	Area Scanning Technique
+sin campo	Arhat Fist
+sin campo	Arm Growth Technique
+sin campo	Arm of Shukaku
+sin campo	Armour of Sand
+sin campo	Armour of Sticky Gold
+sin campo	Art (jutsu)
+sin campo	Ascension and Fall
+sin campo	Assassination Technique
+sin campo	Assimilation: Rock Blizzard
+sin campo	Assimilation: Rock Tank
+sin campo	Assimilation: Sand Binding Coffin
+sin campo	Assimilation: Sand Waterfall Funeral
+sin campo	Asura Attack
+sin campo	Asura Path
+sin campo	Attack of the Twin Demons
+sin campo	Auger
+sin campo	Avalanche Dance
+sin campo	Azure Stream
+sin campo	Ball of Light Technique
+sin campo	Ballistic Waterwheel
+sin campo	Bando's Chakra Armour
+sin campo	Banshō Kokuin
+sin campo	Banshō Ten'in
+sin campo	Barrage of Gentle Fists
+sin campo	Barrier Method Formation
+sin campo	Barrier Method Formation — Triple Formula
+sin campo	Barrier Shattering Technique
+sin campo	Barrier Talisman: Armoured Eye
+sin campo	Barrier: Canopy Method Formation
+sin campo	Barrier: Toad Gourd Prison
+sin campo	Baryon Bullet Barrage
+sin campo	Baryon Mode
+sin campo	Baryon Rasengan
+sin campo	Baryon Rasengan: Heaven Pierce
+sin campo	Baryon Tail Breaker
+sin campo	Baryon: Scarlet Flash
+sin campo	Bashōsen: Coil of Earth
+sin campo	Bashōsen: Coil of Fire
+sin campo	Bashōsen: Coil of Lightning
+sin campo	Bashōsen: Coil of Water
+sin campo	Bashōsen: Coil of Wind
+sin campo	Bat Controlling: Ultrasonic Mind Waves
+sin campo	Battōjutsu
+sin campo	Beast Sealing Technique
+sin campo	Beast Tearing Gale Palm
+sin campo	Beast Tearing Palm
+sin campo	Beast-Human Fury Kicks
+sin campo	Beast-Human Needle Senbon
+sin campo	Bee Bomb Technique
+sin campo	Bee Honey Technique
+sin campo	Beeswax Clone
+sin campo	Beheading Prison Chop
+sin campo	Beigoma
+sin campo	Bell Barrier Technique
+sin campo	Bell-Flowered Lightning Blade
+sin campo	Big Ball Rasengan
+sin campo	Big Ball Rasengan: Rising Attack
+sin campo	Big Ball Rasenshuriken
+sin campo	Big Ball Spiralling Serial Spheres
+sin campo	Big Ball Spiralling Serial Zone Spheres
+sin campo	Big Ball: Tailed Beast Rasenshuriken
+sin campo	Big Truth-Seeking Ball
+sin campo	Biguro
+sin campo	Binding Smoke Prison
+sin campo	Binding Snake Glare Spell
+sin campo	Biting Cut
+sin campo	Black Dream
+sin campo	Black Holy Hammer
+sin campo	Black Iron Fist
+sin campo	Black Lightning
+sin campo	Black Needle Stab
+sin campo	Black Passing Secret Fang Technique Machine One Shot
+sin campo	Black Rain
+sin campo	Black Secret Technique Flame Filling Flower
+sin campo	Black Secret Technique Machine One Shot
+sin campo	Black Secret Technique Machine Two Shot
+sin campo	Black Secret Technique Manipulated Flame Scorpion Play
+sin campo	Black Secret Technique Revolving Flame Arson
+sin campo	Black Secret Technique — Machine Triple Shot
+sin campo	Black Secret Technique: Black Iron
+sin campo	Black Secret Technique: Salamander
+sin campo	Black Secret Technique: Three Great Kyōgen
+sin campo	Black Secret Technique: Three Great Tragedies
+sin campo	Black Tornado
+sin campo	Blade Concealed in Glamour
+sin campo	Blade of Wind
+sin campo	Blade of Wind Barrage
+sin campo	Blade of Wind Hurricane
+sin campo	Blastsword Technique: Blasting Bridle Repeating Death
+sin campo	Blastsword: Consecutive Slashes
+sin campo	Blastsword: Earth Rupture
+sin campo	Blaze Release: Dragon Flame Release Song Technique
+sin campo	Blaze Release: Flame Formation Wall Technique
+sin campo	Blaze Release: Great Fireball Technique
+sin campo	Blaze Release: Honoikazuchi
+sin campo	Blaze Release: Kagutsuchi
+sin campo	Blaze Release: Kagutsuchi — Flying Flame
+sin campo	Blaze Release: Kagutsuchi — Heaven Step
+sin campo	Blaze Release: Kagutsuchi — Porcupine
+sin campo	Blaze Release: Susanoo Kagutsuchi
+sin campo	Blaze Release: Susanoo Ōdachi
+sin campo	Blaze Release: Yasaka Magatama
+sin campo	Blazing Lightning Kunai
+sin campo	Blazing Shuriken Dance
+sin campo	Blinding Bubbles Technique
+sin campo	Blinding Wide Sand Formation: Noise
+sin campo	Blocking Technique Absorption Seal
+sin campo	Blood Dragon Ascension
+sin campo	Blood Dragon Bullet
+sin campo	Blood Needle
+sin campo	Blood Transformation Technique
+sin campo	Bloody Mist Absorption Technique
+sin campo	Bluntsword: Spin Strike
+sin campo	Body Alteration
+sin campo	Body Controlling Technique
+sin campo	Body Elimination Technique
+sin campo	Body Flicker Technique: Flame Slash
+sin campo	Body Fluid Shedding Technique
+sin campo	Body Oxidation Technique
+sin campo	Body Pathway Derangement
+sin campo	Body Recreation Technique
+sin campo	Body Revival Technique
+sin campo	Boil Release: Flower Repentance Technique
+sin campo	Boil Release: Steam Explosion
+sin campo	Boil Release: Unrivalled Strength
+sin campo	Bolting Blossom
+sin campo	Bomb Setting Huge Success!
+sin campo	Bone Pellet
+sin campo	Booby Trap
+sin campo	Boruto Rush
+sin campo	Boruto Stream
+sin campo	Boruto Stream Rasengan
+sin campo	Boruto Strike
+sin campo	Bouncy Bouncy Technique
+sin campo	Brace Yourself!
+sin campo	Branding Punishment
+sin campo	Brilliant Fluttering Wings
+sin campo	Broadaxe
+sin campo	Bubble Clone Technique
+sin campo	Bubblegum Ninjutsu
+sin campo	Bug Bite
+sin campo	Bunmawashi
+sin campo	Burial Arm Attack
+sin campo	Burning Legs
+sin campo	Burning Passion
+sin campo	Burning Slap of Youth
+sin campo	Butterfly Bullet Bombing
+sin campo	Butterfly Mode
+sin campo	By Brute Force
+sin campo	Bō Shadow Clone Technique
+sin campo	Bōjutsu: Three-Section Staff
+sin campo	C0
+sin campo	C2
+sin campo	C3
+sin campo	Cactus Genjutsu
+sin campo	Caged Heat Arson Prison
+sin campo	Calamity Flame
+sin campo	Calling on Tears Technique
+sin campo	Calorie Control
+sin campo	Car Mode
+sin campo	Carbon Armour
+sin campo	Carbon Control
+sin campo	Carbon Ring
+sin campo	Carbon Whip
+sin campo	Carpet Bombing
+sin campo	Casualty Puppet
+sin campo	Cat Chakra Claw
+sin campo	Cat Claw
+sin campo	Cat Claw Foot
+sin campo	Cat Covering
+sin campo	Cat Fire Bowl
+sin campo	Cat Flame Roaring Fire
+sin campo	Cat Food Clone
+sin campo	Cat God Possession: Monster Cat Beckoning Technique
+sin campo	Cat Surprise
+sin campo	Cell Activation Technique
+sin campo	Cellular Regeneration Absorption
+sin campo	Cellular Regeneration Ejection
+sin campo	Certain-Kill Ice Spears
+sin campo	Certain-Kill Treasured Tool Meteor
+sin campo	Cha Barrage
+sin campo	Chain
+sin campo	Chain Pull
+sin campo	Chain Rope
+sin campo	Chained Heaven
+sin campo	Chained Prison Explosion
+sin campo	Chains: Twin Fangs Slash
+sin campo	Chakra Absorbing Snakes
+sin campo	Chakra Blade: Straight Line
+sin campo	Chakra Blade: Wind Sword
+sin campo	Chakra Burning
+sin campo	Chakra Control: Bind
+sin campo	Chakra Disguise
+sin campo	Chakra Draining Seal
+sin campo	Chakra Edible Creation
+sin campo	Chakra Enhanced Strength
+sin campo	Chakra Enhancing Music
+sin campo	Chakra Entity
+sin campo	Chakra Ghost Technique
+sin campo	Chakra Hair Trap Technique
+sin campo	Chakra Liquid
+sin campo	Chakra Scalpel Snake Crush
+sin campo	Chakra Scalpel: Cruelty
+sin campo	Chakra Scalpel: Destruction
+sin campo	Chakra Scalpel: Sever
+sin campo	Chakra Shock Slash
+sin campo	Chakra Shockwave Slash
+sin campo	Chakra Slicers
+sin campo	Chakra Suppression Technique
+sin campo	Chakra Sword: Great Intersecting Wound
+sin campo	Chakra Threads (Fūma)
+sin campo	Chakra Transfer Technique
+sin campo	Chaos Fan Dance
+sin campo	Charge! Konohamaru Army Corps!
+sin campo	Charge! Konohamaru Platoon
+sin campo	Charging Bullet
+sin campo	Cherry Blossom Banner
+sin campo	Cherry Blossom Clone Technique
+sin campo	Cherry Blossom Impact
+sin campo	Cherry Blossom Profusion Palm
+sin campo	Cherry Blossom Tearing Impact
+sin campo	Cherry Blossom Violent Impact
+sin campo	Cherry Blossom Wild Dance: Chidori
+sin campo	Chibaku Tensei: Heavenly Fall
+sin campo	Chibaku Tensei: Kirin Twin Birth
+sin campo	Chidori Current
+sin campo	Chidori Current: Black Heaven Collision
+sin campo	Chidori Katana: Crescent Shadow
+sin campo	Chidori Light Sword
+sin campo	Chidori Senbon
+sin campo	Chidori Sharp Spear
+sin campo	Chidori Sharp Spear: Heaven Step
+sin campo	Chidori Sharp Spear: Lightning Flower
+sin campo	Chidori True Spear
+sin campo	Chidori: Chakra Blade
+sin campo	Chidori: Cry of the Thundergod
+sin campo	Chidori: Fall
+sin campo	Chidori: Lightning Strike
+sin campo	Chidori: Star Crusher
+sin campo	Chidori: Thunder
+sin campo	Chidori: Thunderclap
+sin campo	Chopping Punishment
+sin campo	Chubby Go-Round
+sin campo	Chubby Megaton
+sin campo	Chunk Slash
+sin campo	Circle Wild Dance
+sin campo	Circular Formation
+sin campo	Claw Creation Technique
+sin campo	Claw Mark
+sin campo	Claw of Shukaku
+sin campo	Clawing Swift Wolf Fang
+sin campo	Clay Clone
+sin campo	Clethra
+sin campo	Cliff Climbing Practice
+sin campo	Climbing Sparrow
+sin campo	Cloak of Invisibility Technique
+sin campo	Clone Body Blow
+sin campo	Clone Combo
+sin campo	Clone Flicker
+sin campo	Clone Flying Arrow
+sin campo	Clone Great Explosion
+sin campo	Clone Ladder
+sin campo	Clone Lasso
+sin campo	Clone Snakes
+sin campo	Clone Snakes: Serpent Technique
+sin campo	Clone Spinning Heel Drop
+sin campo	Clone Trap
+sin campo	Cloth Binding Technique
+sin campo	Cloud-Style Crescent Moon Beheading
+sin campo	Cloud-Style Deception Beheading
+sin campo	Cloud-Style Flame Beheading
+sin campo	Cloud-Style Flying Sword
+sin campo	Cloud-Style Front Beheading
+sin campo	Cloud-Style Reverse Beheading
+sin campo	Cloud-Style Rising Dragon
+sin campo	Club Technique
+sin campo	Coercion Sharingan
+sin campo	Coiling Around
+sin campo	Cold Attack of the Demon Blade
+sin campo	Cold Needles
+sin campo	Collaboration: Ultimate Art
+sin campo	Colour Course Change
+sin campo	Combination Art
+sin campo	Combination Secret Technique
+sin campo	Combined Killing Art
+sin campo	Combo Attack: Shinra Tensei
+sin campo	Combo Small Birds
+sin campo	Coming of Spring Kick
+sin campo	Coming of the Lightning Fire Phoenix Technique
+sin campo	Complete Body Susanoo: Kishin
+sin campo	Compression Rasengan
+sin campo	Concealed Sand Picture Cat
+sin campo	Concealment
+sin campo	Concussive Chakra Cannon
+sin campo	Confinement Barrier
+sin campo	Confusing Claw Instant Thrust
+sin campo	Continuous Tailed Beast Balls
+sin campo	Contract Seal
+sin campo	Cooperation Tailed Beast Ball
+sin campo	Copy Ninjutsu
+sin campo	Coral Palm
+sin campo	Coral Ripples Rising
+sin campo	Coral Rising Attack
+sin campo	Corpse Clone Technique
+sin campo	Covert Cut
+sin campo	Crane Wing Formation
+sin campo	Crane Wing Formation (Eight Gates)
+sin campo	Crazy Butterfly Kick
+sin campo	Crazy Butterfly Punch
+sin campo	Crazy Hair Technique
+sin campo	Creation of All Things Technique
+sin campo	Creative Destruction
+sin campo	Crescent Moon Rasengan
+sin campo	Crimson Earth
+sin campo	Crimson Flash Colliding Fist
+sin campo	Crimson Impact
+sin campo	Crimson Iron Cannon Blade
+sin campo	Crimson Leaf Dream
+sin campo	Crimson Lotus Lightning Fire Technique
+sin campo	Cross Lariat
+sin campo	Crow Clone Technique
+sin campo	Cruelty
+sin campo	Crushing Collision
+sin campo	Crushing Rage: Rasengan
+sin campo	Crushing Snake Constriction
+sin campo	Cry of the Raijin
+sin campo	Crystal Armour
+sin campo	Crystal Barrier Technique
+sin campo	Crystal Release: Crystal Lance
+sin campo	Crystal Release: Crystal Needles
+sin campo	Crystal Release: Crystal Pentagonal Prison
+sin campo	Crystal Release: Crystal Wheel
+sin campo	Crystal Release: Growing Crystal Thorns
+sin campo	Crystal Release: String of Glory
+sin campo	Culminated Feelings: Wind Lightning Cherry Blossom Formation
+sin campo	Curse Technique: Body Controlling Manipulated Blood
+sin campo	Curse Technique: Death Controlling Possessed Blood
+sin campo	Cursed Doll
+sin campo	Cursed Seal of Earth
+sin campo	Cursed Seal of Heaven
+sin campo	Cursed Seal: Killing Shout
+sin campo	Cursed Strength
+sin campo	Cursed Tongue Eradication Seal
+sin campo	Cypress
+sin campo	Daihakoten
+sin campo	Daikokuten
+sin campo	Daikokuten: Collapse
+sin campo	Daikokuten: Disaster
+sin campo	Daikokuten: Divine Descent
+sin campo	Daikokuten: Falling Star
+sin campo	Daikokuten: Karma Flame
+sin campo	Daikokuten: Shokatsu
+sin campo	Daikokuten: Sukunahikona: Twin Crash
+sin campo	Daikokuten: Triple
+sin campo	Dance Performance: Second Step
+sin campo	Dance of the Camellia
+sin campo	Dance of the Clematis: Flower
+sin campo	Dance of the Clematis: Vine
+sin campo	Dance of the False Cleavers
+sin campo	Dance of the Fireball
+sin campo	Dance of the Genji
+sin campo	Dance of the Kusanagi
+sin campo	Dance of the Larch
+sin campo	Dance of the Rising Dragon
+sin campo	Dance of the Seedling Fern
+sin campo	Dance of the Shikigami: Explosion
+sin campo	Dance of the Shikigami: Punishment
+sin campo	Dance of the Shikigami: Storm
+sin campo	Dance of the Sickle Blade: Falling Descent Blade
+sin campo	Dance of the Sickle Blade: Rising Lift Blade
+sin campo	Dance of the Sickle Blade: Strong Blade
+sin campo	Dance of the Sickle Blade: Vertical Revolving Blade
+sin campo	Dance of the Sword
+sin campo	Dance of the Willow
+sin campo	Dancing Blade Risk
+sin campo	Dark Cloud
+sin campo	Dark Medicine
+sin campo	Dark Release: Judgment
+sin campo	Dark Smoke Sphere
+sin campo	Darkness Wave
+sin campo	Dead Soul Technique
+sin campo	Death Technique: Heart Sever
+sin campo	Death Technique: Returning Soul Play
+sin campo	Decapitating Reciprocation
+sin campo	Deep Crimson Spiral
+sin campo	Deer Butterfly Seal Binding
+sin campo	Delicate Illness Extraction Technique
+sin campo	Demon Fox Cloak
+sin campo	Demonic Flute: Floating Sound
+sin campo	Demonic Flute: Illusionary Warriors Manipulating Melody
+sin campo	Demonic Flute: Phantom Sound Chains
+sin campo	Demonic Flute: Phantom Spirit Wave
+sin campo	Demonic Flute: Three Subordinates Interment Melody
+sin campo	Demonic Illusion: Cajolery of Glamour
+sin campo	Demonic Illusion: Dancing Blossom Swarm Technique
+sin campo	Demonic Illusion: Double False Surroundings Technique
+sin campo	Demonic Illusion: False Surroundings Technique
+sin campo	Demonic Illusion: Flying Shadow
+sin campo	Demonic Illusion: Illusory Delicate Blossom Technique
+sin campo	Demonic Illusion: Lingering Phantom Blossom Technique
+sin campo	Demonic Illusion: Mirage Crow
+sin campo	Demonic Illusion: Mirror Heaven and Earth Change
+sin campo	Demonic Illusion: Nail Paralysis
+sin campo	Demonic Illusion: Shackling Stakes Technique
+sin campo	Demonic Illusion: Steaming Multistoried Building
+sin campo	Demonic Illusion: Toad Confrontation Chant
+sin campo	Demonic Illusion: Transforming Flower Technique
+sin campo	Demonic Illusion: Tree Binding Destruction
+sin campo	Demonic Illusion: Tree Binding Wind Blade
+sin campo	Demonic Illusion: Tree Tower
+sin campo	Demonic Illusion: Triple Funeral
+sin campo	Demonic Mirror Clone Technique
+sin campo	Demonic Mirroring Ice Murder
+sin campo	Demonic Mirroring Ice Wall
+sin campo	Demonic Mirroring Thin Ice
+sin campo	Demonic Rush
+sin campo	Demonic Statue of the Outer Path (jutsu)
+sin campo	Demonic Statue of the Outer Path: Palm
+sin campo	Desert Attack: Destruction Funeral
+sin campo	Desert Attack: Heavenly Funeral
+sin campo	Desert Suspension
+sin campo	Desert Wave
+sin campo	Desert: Hand
+sin campo	Destroying Chaotic Snakes
+sin campo	Destroying Smell Smoke Prison
+sin campo	Destruction Beam
+sin campo	Destructive Beauty
+sin campo	Destructive Jinrai
+sin campo	Destructive Shock
+sin campo	Deutzia
+sin campo	Deva Path
+sin campo	Deviate Sword
+sin campo	Devouring Barrier Sphere Trap
+sin campo	Dharma Power Barrier: Auspicious Sign
+sin campo	Dharma Power Seal
+sin campo	Dharma Power Sealing Technique: Sen no Rikyū
+sin campo	Dharma Power: Silhouette
+sin campo	Discharge Lightning Calamity Technique
+sin campo	Disturbance Taijutsu
+sin campo	Divine Might: Thousand Blades of Hearts - Instant Falcon Thunder Burial
+sin campo	Divine Retribution
+sin campo	Divine Sword: Sword of Nunoboko
+sin campo	Diving Snake Attack
+sin campo	Division
+sin campo	Dog Wall Formation
+sin campo	Don't Let Your Guard Down!
+sin campo	Double Black Panther
+sin campo	Double Dynamic Entry
+sin campo	Double Heavenly Foot of Pain
+sin campo	Double Human Bullet Tank
+sin campo	Double Rasengan
+sin campo	Dragging Punishment
+sin campo	Dragon Cat
+sin campo	Dragon Flame Wild Dance
+sin campo	Dragon Spying Technique
+sin campo	Dragon Tail Foot
+sin campo	Dramingo
+sin campo	Drilling Bee
+sin campo	Drilling Crimson Blade
+sin campo	Drilling Hand of Sage Lightning
+sin campo	Drilling Needles
+sin campo	Drilling Sky Dancing Fan
+sin campo	Drooping Flower
+sin campo	Drop Kick
+sin campo	Drowning Bubble Technique
+sin campo	Drowning Water Blob Technique
+sin campo	Drunken Fist
+sin campo	Dummy Balloon
+sin campo	Dust Cloud Ignition Technique
+sin campo	Dust Cloud Sandstorm
+sin campo	Dust Release: Detachment of the Primitive World Technique Area
+sin campo	Dust Wind Technique
+sin campo	Dustless Bewildering Cover
+sin campo	Dying Wail Fist
+sin campo	Dynamic Action
+sin campo	Dynamic Entry
+sin campo	Dynamic Marking
+sin campo	Dōjutsu: Inferno
+sin campo	Dōjutsu: Powerful Calm
+sin campo	Dōjutsu: Prison Flame Annihilation
+sin campo	Early Sacrifice
+sin campo	Early Summer Rain
+sin campo	Earth Cutter
+sin campo	Earth Dragon Bullet Technique (game)
+sin campo	Earth Grudge Fear
+sin campo	Earth Grudge Fear: Final Shot
+sin campo	Earth Release Resurrection Technique: Corpse Soil
+sin campo	Earth Release: Bog
+sin campo	Earth Release: Bullet Rock Technique
+sin campo	Earth Release: Demonic Rock Spider Armour
+sin campo	Earth Release: Double Suicide Decapitation Technique
+sin campo	Earth Release: Earth Crust Tearing Impact
+sin campo	Earth Release: Earth Mausoleum Dumpling
+sin campo	Earth Release: Earth Pillar Explosion
+sin campo	Earth Release: Earth Quartz Technique
+sin campo	Earth Release: Earth Shore Return
+sin campo	Earth Release: Erupting Rock Mountain Cannon
+sin campo	Earth Release: Floating Ring Rock Technique
+sin campo	Earth Release: Golem Technique Boulder Wave
+sin campo	Earth Release: Golem Technique Earth Flattener
+sin campo	Earth Release: Golem Technique Stone Prayer
+sin campo	Earth Release: Hardening Technique
+sin campo	Earth Release: Hiding Like a Mole Technique
+sin campo	Earth Release: Hiding in Rock Technique
+sin campo	Earth Release: Light-Weight Rock Technique
+sin campo	Earth Release: Moving Earth Core
+sin campo	Earth Release: Mud Body Technique
+sin campo	Earth Release: Mud Spore
+sin campo	Earth Release: Mud Wolves
+sin campo	Earth Release: Multiple Earth-Style Wall
+sin campo	Earth Release: Rending Drill Fang
+sin campo	Earth Release: Rising Rock Technique
+sin campo	Earth Release: Rock Brick Cane
+sin campo	Earth Release: Rock Droop Ice Technique
+sin campo	Earth Release: Rock Hammer Technique
+sin campo	Earth Release: Rock Pillar Spears
+sin campo	Earth Release: Rock Section Cane
+sin campo	Earth Release: Rock Shelter
+sin campo	Earth Release: Rock Shuriken
+sin campo	Earth Release: Rock-Tatami Technique
+sin campo	Earth Release: Shadow Clone
+sin campo	Earth Release: Stamping Rock Explosion Technique
+sin campo	Earth Release: Sticky Earth Drop
+sin campo	Earth Release: Stone Luster
+sin campo	Earth Release: Subterranean Voyage
+sin campo	Earth Release: Super Fist Rock Technique
+sin campo	Earth Release: Ultra-Added-Weight Rock Technique
+sin campo	Earth Release: Ultralight-Weight Rock Technique
+sin campo	Earth Release: Underground Projection Fish Technique
+sin campo	Earth Release: Underground Split
+sin campo	Earth Splitting
+sin campo	Earth-Shattering
+sin campo	Earth-Tearing Erupting Flame
+sin campo	Earth-Tearing Foot
+sin campo	Echo Technique
+sin campo	Echolocation Technique
+sin campo	Eight Branches Technique
+sin campo	Eight Gates
+sin campo	Eight Gates Released Formation
+sin campo	Eight Trigrams Aerial Attack
+sin campo	Eight Trigrams Aiki Palm
+sin campo	Eight Trigrams Breaching Vacuum Palm
+sin campo	Eight Trigrams Four Sky Palms
+sin campo	Eight Trigrams Lion Palm
+sin campo	Eight Trigrams Mountain Crusher
+sin campo	Eight Trigrams One Hundred Twenty-Eight Palms
+sin campo	Eight Trigrams Palms Great Revolving Heaven
+sin campo	Eight Trigrams Palms Revolving Heaven
+sin campo	Eight Trigrams Palms Revolving Heaven: Sever
+sin campo	Eight Trigrams Palms Storm Dance
+sin campo	Eight Trigrams Palms Twin Handed Back
+sin campo	Eight Trigrams Palms Vacuum Heaven
+sin campo	Eight Trigrams Sealing Style
+sin campo	Eight Trigrams Sect Palm Wave
+sin campo	Eight Trigrams Sixteen Palms
+sin campo	Eight Trigrams Sixty-Four Palms
+sin campo	Eight Trigrams Spirit Sixty-Four Palms
+sin campo	Eight Trigrams Thirty-Two Palms
+sin campo	Eight Trigrams Three-Hundred-Sixty-One Style
+sin campo	Eight Trigrams Twin Lions Crumbling Attack
+sin campo	Eight Trigrams Vacuum Lion Palm
+sin campo	Eight Trigrams Vacuum Palm
+sin campo	Eight Trigrams Vacuum Wall Palm
+sin campo	Eighty Gods Vacuum Attack
+sin campo	Elbow
+sin campo	Electric Eye Laser
+sin campo	Empty Crash
+sin campo	Empty Flaming Prison of Coiled Snakes
+sin campo	Enclosing Technique
+sin campo	Engraved Tsukuyomi
+sin campo	Enma Summoning: Adamantine Monkey Dance
+sin campo	Ensnaring Exploding Flame
+sin campo	Ephemeral
+sin campo	Erupting Dust Sand
+sin campo	Erupting Falling Stomp
+sin campo	Erupting Formation Body
+sin campo	Erupting Interment Dust
+sin campo	Erupting Propulsion Fist
+sin campo	Erupting Revolving Arm
+sin campo	Erupting Revolving Foot
+sin campo	Erupting Strong Foot
+sin campo	Erupting Thrust Cannon
+sin campo	Eruption Legs
+sin campo	Eternal Lightning
+sin campo	Eternal Rival (Ultimate Ninja 3)
+sin campo	Eternal Rival (Ultimate Ninja Storm Revolution)
+sin campo	Evasion Technique
+sin campo	Evening Elephant
+sin campo	Evening Shower Heavenly Crush
+sin campo	Event Recording
+sin campo	Evernight
+sin campo	Evil Deeds
+sin campo	Evil Disturbance Waltz
+sin campo	Evil Greatness
+sin campo	Evilest Assassins
+sin campo	Exclusive Summoning: Zero-Tails
+sin campo	Execution by Kiss
+sin campo	Existence Beheading
+sin campo	Expansive Truth-Seeking Ball
+sin campo	Exploding Circle
+sin campo	Exploding Dragon Strike
+sin campo	Exploding Flame Shot
+sin campo	Exploding Human Technique
+sin campo	Exploding Insect
+sin campo	Exploding Mucus Shot
+sin campo	Exploding Sand Boulder
+sin campo	Exploding Sasumata Attack
+sin campo	Exploding Tree Spear
+sin campo	Explosion Release: Defence Technique
+sin campo	Explosion Release: Impact
+sin campo	Explosion Release: Instantaneous Incineration
+sin campo	Explosion Release: Landmine Fist
+sin campo	Explosion Release: Quick Explosive Kick
+sin campo	Explosion: Ice Mountain Destruction
+sin campo	Explosive Bubble
+sin campo	Explosive Clay
+sin campo	Explosive Clay Dolls
+sin campo	Explosive Clay: Snake
+sin campo	Explosive Clay: Twin Birds
+sin campo	Explosive Flower
+sin campo	Explosive Great Ball Roll
+sin campo	Explosive Landmines
+sin campo	Explosive Parachute
+sin campo	Extinction: Still Water Slash
+sin campo	Extreme Decapitating Airwaves
+sin campo	Eye Mind Reading
+sin campo	Face Copying Technique
+sin campo	Fairy Tale Destruction
+sin campo	Fairy Tale Get
+sin campo	Falling Aerial Blossom Explosion
+sin campo	Falling Chain
+sin campo	Falling Fire Scatter
+sin campo	Falling Vortex Interment
+sin campo	Falling Wrapping Thrust
+sin campo	Fan Wind Roaring Wall
+sin campo	Fang Beheading Fang
+sin campo	Fang Heaven Wolf
+sin campo	Fang Insects Fang
+sin campo	Fang Passing Fang
+sin campo	Fang Rotating Fang
+sin campo	Fang Violent Fang
+sin campo	Fang Wolf Fang
+sin campo	Fang's Rush
+sin campo	Fangs of Lightning
+sin campo	Fangs of the Monkey King
+sin campo	Fanned Calamity Flames
+sin campo	Fanned Flame Great Fire
+sin campo	Fanned Flame Great Fire: Circle Pocket
+sin campo	Fantasy
+sin campo	Fart
+sin campo	Fat Couple Attack
+sin campo	Favourable Wind
+sin campo	Feather Bombardment
+sin campo	Feather Launching
+sin campo	Fierce Attack Wind Sphere
+sin campo	Fierce Snake
+sin campo	Fierce Snake Trample
+sin campo	Fiery Paper Star of God
+sin campo	Fighting Tongue Slash
+sin campo	Final Move
+sin campo	Finger Carving Seal
+sin campo	Fire Leaping Windhole
+sin campo	Fire Rat
+sin campo	Fire Rat's Fur Coat
+sin campo	Fire Release Bullet: "Blaze"
+sin campo	Fire Release Chakra Mode
+sin campo	Fire Release: Big Flame Bullet
+sin campo	Fire Release: Blazing Meteors
+sin campo	Fire Release: Burning Circle
+sin campo	Fire Release: Extinguishing Curtain Field
+sin campo	Fire Release: Fire Wind Wild Blade
+sin campo	Fire Release: Flame Attack
+sin campo	Fire Release: Flame Capture
+sin campo	Fire Release: Flame Murdering Boundary
+sin campo	Fire Release: Flame Spear
+sin campo	Fire Release: Flame Tiger Bombing
+sin campo	Fire Release: Flame Wrapping Sickle Dance
+sin campo	Fire Release: Flying Flame Bullet
+sin campo	Fire Release: Great Fire Annihilation: Dust
+sin campo	Fire Release: Great Fire Annihilation: Earth
+sin campo	Fire Release: Great Fire Annihilation: Heaven
+sin campo	Fire Release: Great Fire Heavenly Prison
+sin campo	Fire Release: Great Fire Wall Technique
+sin campo	Fire Release: Great Fire Whirlwind
+sin campo	Fire Release: Great Fireball Technique — Revolving Flame
+sin campo	Fire Release: Great Fireball Technique: Falling Fire
+sin campo	Fire Release: Great Fireball Technique: First Step
+sin campo	Fire Release: Great Fireball Technique: Onibi
+sin campo	Fire Release: Great Flame Flower
+sin campo	Fire Release: Great Flame Rasengan
+sin campo	Fire Release: Heavenly Prison
+sin campo	Fire Release: Hiding in Ash and Dust Technique
+sin campo	Fire Release: Hiding in Fire Technique
+sin campo	Fire Release: Hurricane Oil Flame Bullet
+sin campo	Fire Release: Nail Crimson Crow Leap
+sin campo	Fire Release: Phoenix Sage Formation Technique
+sin campo	Fire Release: Prison Flame Mask
+sin campo	Fire Release: Roaring Flame Technique
+sin campo	Fire Release: Smokescreen Gale
+sin campo	Fire Release: Two-Headed Dragon Fire: Heaven
+sin campo	Fire Release: Uchiha Great Flame Sphere
+sin campo	Fire Release: Water Mist
+sin campo	Fire Release: Wind Release: Blazing Wind Wild Wave
+sin campo	Fire Whirlwind Vortex Technique
+sin campo	First Axe Strike
+sin campo	Fission Technique
+sin campo	Fist Slam
+sin campo	Five Elements Unseal
+sin campo	Five Release Great Combo Technique
+sin campo	Five-Mountain Jump
+sin campo	Five-Seal Barrier
+sin campo	Five-Seal Barrier Pass Technique
+sin campo	Flame Circuit
+sin campo	Flame Combo
+sin campo	Flaming Arrow Warhead
+sin campo	Flaming Arrow of Amazing Ability
+sin campo	Flaming Fang: Petrification Poison
+sin campo	Flash
+sin campo	Flash Cross Sever
+sin campo	Flash Mode
+sin campo	Flash Revolving Foot
+sin campo	Flash Slice
+sin campo	Flash Swallow Dance: Heaven Step
+sin campo	Flashing Bell Beams
+sin campo	Flawless Three
+sin campo	Flea Shuriken
+sin campo	Flight
+sin campo	Flight Mode
+sin campo	Floating Bugs
+sin campo	Flower Dance
+sin campo	Flower Ninja Art
+sin campo	Flower Ninja Art: Many Blooming Flowers
+sin campo	Flower Ninja Art: Many Releasing Flowers
+sin campo	Flower Ninja Art: Mirror Flower Water
+sin campo	Flower Shuriken: Falling Blossoms and Scattering Leaves
+sin campo	Flower–Fruit Mountain
+sin campo	Flowing Blade
+sin campo	Flowing Wall Sand
+sin campo	Fluttering Heaven
+sin campo	Flying Attack
+sin campo	Flying Claw
+sin campo	Flying Nail Mist Soaring
+sin campo	Flying Revolving Sword
+sin campo	Flying Single Foot
+sin campo	Flying Swallow
+sin campo	Flying Swallow Barrage
+sin campo	Flying Swallow: Cross Cut
+sin campo	Flying Thunder God Mutually Instantaneous Revolving Technique
+sin campo	Flying Thunder God Slash
+sin campo	Flying Thunder God Technique
+sin campo	Flying Thunder God Technique (Boruto)
+sin campo	Flying Thunder God — Second Step
+sin campo	Flying Thunder God: Sequential Steps
+sin campo	Flying Thunder God: Space–Time Hurricane Flash Sequential Steps: Style Zero
+sin campo	Forbidden Individual Curse Tag
+sin campo	Forbidden Technique: Dead Soul Technique
+sin campo	Forbidden Technique: Gedō Seal
+sin campo	Forbidden Technique: Impure World Seal Destruction
+sin campo	Formation Ino–Shika–Chō
+sin campo	Formation of Ten Thousand Snakes
+sin campo	Forward Trampling Jump
+sin campo	Four Corner Seal Teleportation
+sin campo	Four Legs Technique
+sin campo	Four Snakes Intimidating Thrust
+sin campo	Four Symbols Puppet Shinobi
+sin campo	Four Symbols Seal
+sin campo	Freight Bundle Bubble
+sin campo	Frog
+sin campo	Frog Kata
+sin campo	Frog Kata: Dual Gale
+sin campo	Frog Kata: Frog Throw
+sin campo	Frog Kata: Heaven Return
+sin campo	Frog Kata: Roaring Attack
+sin campo	Frog Strike
+sin campo	Front Lotus
+sin campo	Front Lotus Guy Version
+sin campo	Front Lotus of Love and Youth
+sin campo	Front Lotus: Eight Trigrams Palms Revolving Heaven
+sin campo	Frying Pan Attack
+sin campo	Fugai's Howl
+sin campo	Furious Smelting
+sin campo	Furious Smelting (game)
+sin campo	Furious Smelting: Scythe
+sin campo	Furious Smelting: Whirlwind
+sin campo	Furious Tail Strike
+sin campo	Future Telling
+sin campo	Fūinjutsu Trap
+sin campo	Fūma Shuriken Shadow Clone
+sin campo	Gale Bullet
+sin campo	Gamaken's Clumsy Shake-Down
+sin campo	Gelel Beast Mode
+sin campo	Gelel Blast
+sin campo	Gelel Laser
+sin campo	Gelel Rasengan
+sin campo	Genes of the First
+sin campo	Genjutsu Ball Trap
+sin campo	Genjutsu Binding
+sin campo	Genjutsu Communication
+sin campo	Genjutsu Cursed Seal
+sin campo	Genjutsu Kiss
+sin campo	Genjutsu Protect
+sin campo	Genjutsu: Bell Sound Clone
+sin campo	Genjutsu: Flower Hill
+sin campo	Genjutsu: Ketsuryūgan
+sin campo	Genjutsu: Mirage
+sin campo	Genjutsu: Sharingan
+sin campo	Genjutsu: Unknown Fire
+sin campo	Genjutsu: Yaksha Shark and Birds
+sin campo	Gentle Fist
+sin campo	Gentle Fist Art One Blow Body
+sin campo	Gentle Fist Art: Exorcism
+sin campo	Gentle Fist Instruction
+sin campo	Gentle Fist: Tenketsu Needle
+sin campo	Gentle Phoenix Spiralling Twin Lion Fists
+sin campo	Gentle Step Tailed Beast Twin Lion Fists
+sin campo	Gentle Step Twin Lion Fists
+sin campo	Gentle Step Twin Palms
+sin campo	Gentle Wind Spiralling Twin Lion Fists: Snow White
+sin campo	Giant Insect Fang: Sixty-Four Palms
+sin campo	Giant Sphere
+sin campo	Giant Spider Drop
+sin campo	Giant Spinning Axe
+sin campo	Giant Stick Rampage
+sin campo	Giant Swing
+sin campo	Giant Tree Strong Drop
+sin campo	God of Tides
+sin campo	Goemon Hellfire
+sin campo	Gold Dust Cloud Spear: Thrust Away
+sin campo	Gold Dust Drizzle
+sin campo	Gold Dust Imperial Funeral
+sin campo	Gold Dust Press
+sin campo	Gold Dust Strong Spear
+sin campo	Gold Dust Twin Spear
+sin campo	Gold Dust World Method Ball
+sin campo	Gold and Silver Training: Treasured Tools Wild Dance
+sin campo	Golden Wheel Reincarnation Explosion
+sin campo	Gospel of the Angel
+sin campo	Gozu Tennō
+sin campo	Grass Shadow-Style Emit Destroy Palm
+sin campo	Great Barrage Strike
+sin campo	Great Burial Bullet
+sin campo	Great Cat Claw Attack
+sin campo	Great Crushing Funeral
+sin campo	Great Dance Slash
+sin campo	Great Entrance of Burning Spirit
+sin campo	Great Fire Lightning Flash
+sin campo	Great Gunpowder Attack
+sin campo	Great Harem Technique
+sin campo	Great Roar
+sin campo	Great Rotating Pushing Kick (Failed…)
+sin campo	Great Sand Downpour
+sin campo	Great Sand Eater
+sin campo	Great Sandstorm Technique
+sin campo	Great Sickle Weasel Technique
+sin campo	Great Snake Binding
+sin campo	Great Snake Charmer Technique
+sin campo	Great Snake Thrust
+sin campo	Great Spiralling Ring
+sin campo	Great Strike Outburst
+sin campo	Great Trample Circle
+sin campo	Great Tree Spear
+sin campo	Great Tree World Method
+sin campo	Great Twin Circles
+sin campo	Great Vacuum Cannon
+sin campo	Great Wild Snake
+sin campo	Great Wind Violent Wall
+sin campo	Green Egg Bombs
+sin campo	Green Impact
+sin campo	Green Rain Ground Levelling
+sin campo	Green Roar
+sin campo	Ground Splitting
+sin campo	Grudge Sand Cloud Rend
+sin campo	Grudge Sand Cloud Tear
+sin campo	Guillotine Drop
+sin campo	Gunbai Fanned Wind
+sin campo	Gunpowder Fist
+sin campo	Guts Rasengan
+sin campo	Hair Binding Technique
+sin campo	Hair Camouflage
+sin campo	Hair Needle Senbon
+sin campo	Hanabi Style: Eight Trigrams Sixty-Four Palms
+sin campo	Hanabi Style: Revolving Heaven
+sin campo	Hands of Bonds
+sin campo	Hands of Flame
+sin campo	Haze Ninja Art: Forbidden Technique: Red Spider Lily
+sin campo	Hazy Genjutsu
+sin campo	Hazy Moon
+sin campo	Hazy Moon Night
+sin campo	Headbutt
+sin campo	Headbutt (game)
+sin campo	Heal Bite
+sin campo	Healing Resuscitation Regeneration Technique
+sin campo	Heart Acceleration Technique
+sin campo	Heaven Collapse
+sin campo	Heaven Cutter
+sin campo	Heaven Gold
+sin campo	Heaven Twin Fang
+sin campo	Heaven and Earth Exploding Funeral
+sin campo	Heaven and Earth Lightning Roar
+sin campo	Heaven's Blessing
+sin campo	Heaven's Needle Barrage
+sin campo	Heaven-Bending Bomb Assault
+sin campo	Heavenly Advent
+sin campo	Heavenly Chidori: Cherry Blossom
+sin campo	Heavenly Defending Foot
+sin campo	Heavenly Foot of Pain
+sin campo	Heavenly Foot of Pain: Kirin
+sin campo	Heavenly Ice Chamber
+sin campo	Heavenly Insertion Hammering Star
+sin campo	Heavenly Kick Wild Dance
+sin campo	Heavenly Lightning
+sin campo	Heavenly Palm Wild Dance
+sin campo	Heavenly Prison Fire Sword
+sin campo	Heavenly Punishment
+sin campo	Heavenly Spear Foot
+sin campo	Heavenly Weeping
+sin campo	Heavy Hammer Spark
+sin campo	Heel Falling Attack
+sin campo	Hell Dark Formation
+sin campo	Hell Drop
+sin campo	Hell Stab
+sin campo	Hell Stab Four-Finger Spear Hand: Sky Drop
+sin campo	Hell Stab One-Finger Nukite: Ultimate
+sin campo	Hell Stab Three-Finger Spear Hand: Side Swipe
+sin campo	Hellfire Gale
+sin campo	Hero of the Hidden Sand
+sin campo	Hero of the Sharingan
+sin campo	Hidden Rock Trap
+sin campo	Hidden Shadow Snake Burial
+sin campo	Hidden Shadow Snake Hands
+sin campo	Hidden Shadow Wild Snake Hands
+sin campo	Hiden: Scale Powder Enfolding Attack Technique
+sin campo	Hiden: Scale Powder Technique
+sin campo	Hideout Destruction Trap
+sin campo	Hiding in Shadow Technique
+sin campo	Hiding in a Toad Technique
+sin campo	Hinokagutsuchi
+sin campo	Hog Release: Crazed Fireworks
+sin campo	Hog Release: Tonton
+sin campo	Holly
+sin campo	Honey Spit Trap
+sin campo	Horizon Meteor
+sin campo	Horn Breaking
+sin campo	Horror of Akatsuki
+sin campo	Host Transformation
+sin campo	Hot Sand Waterfall Funeral
+sin campo	Hot-Blooded Dynamic Entry
+sin campo	Howling Hair Sound Wave
+sin campo	Human Beast Combination Transformation: Double-Headed Wolf
+sin campo	Human Bullet Big Tank
+sin campo	Human Bullet Heavy Tank
+sin campo	Human Bullet Tank
+sin campo	Human Bullet Yo-Yo
+sin campo	Human Cocoon Technique
+sin campo	Human Path
+sin campo	Human Shadow Simulation Technique
+sin campo	Hundred Blooming Flowers Technique
+sin campo	Hundred Furious Palms
+sin campo	Hundred Puppet Soul Binding
+sin campo	Hungry Shark Drop
+sin campo	Hunt
+sin campo	Hurricane Head Butt
+sin campo	Hurricane Thunderclap — Majestic Attire Sword Stroke
+sin campo	Husband and Wife Rasengan
+sin campo	Hydrification Technique
+sin campo	Hypnotic Genjutsu: Wild Beast Communication
+sin campo	Hyūga Great Combo Palm
+sin campo	Hyūga: Great Revolving Heaven
+sin campo	I Won't Let You Go!
+sin campo	IQ200
+sin campo	Iai Beheading
+sin campo	Iaidō
+sin campo	Ibuse's Poison Mist
+sin campo	Ice Disk Technique
+sin campo	Ice Prison Technique
+sin campo	Ice Release: Earthen Consecutive Chains of Ice
+sin campo	Ice Release: Ice Peak Crumbling
+sin campo	Ice Release: Ice Rock Dome of Magnificent Nothingness
+sin campo	Ice Release: Ice-Breaking Sledgehammer
+sin campo	Ice Release: Icicle Combo
+sin campo	Ice Release: Icicle Swallow
+sin campo	Ice Release: Whirlwind
+sin campo	Ice Sword Technique
+sin campo	Ice-Breaking Fist
+sin campo	Illusionary Mist
+sin campo	Immortal Body
+sin campo	Impaling Spear Tree
+sin campo	Impermanence of Worldly Things
+sin campo	Improvised Secret Technique: Lightning Ball Shuriken Technique
+sin campo	Incursion of Clarity
+sin campo	Indra's Arrow
+sin campo	Infinite Embrace
+sin campo	Infinite Wild Dance
+sin campo	Ink Bubble Explosion
+sin campo	Ink Clone Technique
+sin campo	Ink Flush
+sin campo	Ink Lariat
+sin campo	Ink Mist Technique
+sin campo	Inner Sakura
+sin campo	Insect Clone Technique
+sin campo	Insect Jamming Technique
+sin campo	Insect Pillar
+sin campo	Insect Pillar Technique
+sin campo	Insect Rope Technique
+sin campo	Insect Spying Technique
+sin campo	Insect Webbing
+sin campo	Instant
+sin campo	Instant Earth Burial
+sin campo	Instant Ice Encasing Technique
+sin campo	Instant Lightning Blade
+sin campo	Instant Lightning: Combination Tag
+sin campo	Instant Path
+sin campo	Instant Water
+sin campo	Intelligence Transmission
+sin campo	Intense Passion: Ferocious Tiger Lotus Peacock Attack
+sin campo	Internal Weapon
+sin campo	Interrogation Genjutsu
+sin campo	Intersection Method
+sin campo	Inukaitakerunomikoto
+sin campo	Inuzuka Clan Glory
+sin campo	Invariant Connection
+sin campo	Iron Armour Seal
+sin campo	Iron Ball Trap
+sin campo	Iron Claw
+sin campo	Iron Hammer of Kirigakure (game)
+sin campo	Iron Mountain Leaning
+sin campo	Iron Pan Furious Attack
+sin campo	Iron Sand Body
+sin campo	Iron Sand Chain World
+sin campo	Iron Sand Clone
+sin campo	Iron Sand Funeral
+sin campo	Iron Sand Gathering Assault
+sin campo	Iron Sand Gathering Assault: Drop
+sin campo	Iron Sand Gathering Assault: Giant Hammer
+sin campo	Iron Sand Gathering Assault: Wedge
+sin campo	Iron Sand Marking
+sin campo	Iron Sand Mountain Range
+sin campo	Iron Sand Scattered Showers
+sin campo	Iron Sand Sky Wings
+sin campo	Iron Sand Wall
+sin campo	Iron Sand Wave
+sin campo	Iron Sand Weaponry
+sin campo	Iron Sand World Method
+sin campo	Iron Sand World Method: Earth Break
+sin campo	Iron Sand: Black Iron Wings
+sin campo	Iwagakure Kinjutsu
+sin campo	Izanami
+sin campo	Jawbreaker
+sin campo	Jet Booster Jump
+sin campo	Jibakugan
+sin campo	Kagura Shuriken
+sin campo	Kagura Square Formation
+sin campo	Kagutsuchi Rasengan
+sin campo	Kaima Form
+sin campo	Kamira's Illusion
+sin campo	Kamui
+sin campo	Kamui Lightning Cutter
+sin campo	Kamui Running
+sin campo	Kamui Running: Brutal
+sin campo	Kanzeon Lotus King
+sin campo	Kara Savagery
+sin campo	Kick Attack Crash
+sin campo	Kido's Juinjutsu
+sin campo	Kirin
+sin campo	Kongukan
+sin campo	Konoha Jōseki Formation
+sin campo	Konoha: True Thousand Hokage Hands
+sin campo	Konohamaru Army Corps! Reach the Goal!
+sin campo	Kotoamatsukami
+sin campo	Kotoamatsukami: Afterglow
+sin campo	Kotoamatsukami: Beam of Light
+sin campo	Kumogakure Taijutsu: Wolf Ring
+sin campo	Kunoichi Rumble
+sin campo	Kurama Arm Attack
+sin campo	Kurama Claw Slice
+sin campo	Kurama Great Crumbling
+sin campo	Kurama Great Rotating Attack
+sin campo	Kurama Twin Palms Attack
+sin campo	Kurama's Shroud
+sin campo	Kuramitsuha
+sin campo	Kāma
+sin campo	Kāma Rasengan
+sin campo	Kāma: Destruction
+sin campo	Kāma: Discharge
+sin campo	Kāma: Great Burial Wave
+sin campo	Kāma: Spiral
+sin campo	Labyrinth Barrier
+sin campo	Labyrinth Genjutsu
+sin campo	Lacquer Bloom
+sin campo	Landmine Field Technique
+sin campo	Landmine Great Plain Technique
+sin campo	Landmine Lance-ification Technique
+sin campo	Landslide Assault
+sin campo	Last Resort: Eight Gates Crumbling Attack
+sin campo	Lava Release Chakra Mode
+sin campo	Lava Release: Expanding Flame Rings
+sin campo	Lava Release: Fiery Rock Bullet
+sin campo	Lava Release: Melting Apparition Technique: Flowing Crest
+sin campo	Lava Release: Rubber Defence
+sin campo	Lava Release: Rubber Rope
+sin campo	Lava Release: Rubber Wall
+sin campo	Lava Release: Scorching Armoured Fist
+sin campo	Lava Release: Scorching Flow Fist
+sin campo	Lava Release: Scorching Flow Peak Rock
+sin campo	Lava Release: Scorching Flower Great Crumbling
+sin campo	Lava Release: Scorching Kick
+sin campo	Leaf Broadminded
+sin campo	Leaf Coiling Whirlwind
+sin campo	Leaf Coiling Wind
+sin campo	Leaf Concentration Practice
+sin campo	Leaf Dragon God
+sin campo	Leaf Drop
+sin campo	Leaf Flash Kick
+sin campo	Leaf Gale
+sin campo	Leaf Great Combo Attack
+sin campo	Leaf Great Flash
+sin campo	Leaf Great Violent Sky
+sin campo	Leaf Great Whirlwind
+sin campo	Leaf Gust
+sin campo	Leaf Hot Wind
+sin campo	Leaf Hurricane Bullet
+sin campo	Leaf Revolving Light
+sin campo	Leaf Rising Wind
+sin campo	Leaf Roaring Flame Hurricane
+sin campo	Leaf Rock-Destroying Rise
+sin campo	Leaf Shuriken
+sin campo	Leaf Springtime of Life Lotus
+sin campo	Leaf Strong Whirlwind
+sin campo	Leaf Style: Swift Sword
+sin campo	Leaf Sweet Riot Car
+sin campo	Leaf Taijutsu: Whirlwind Furious Feet
+sin campo	Leaf Whirlwind
+sin campo	Leaf Windstorm
+sin campo	Leaf-Style Willow
+sin campo	Leaf-Style: Empty Cicada
+sin campo	Leaping Bullet Shell Tower
+sin campo	Leaping Flame Blowing Step
+sin campo	Leech Gap
+sin campo	Legend of the White Fang
+sin campo	Legend's Portion
+sin campo	Liger Bomb
+sin campo	Liger Two Platoons Bomb
+sin campo	Lightning (jutsu)
+sin campo	Lightning Beast Running Technique: Twin
+sin campo	Lightning Blade Kunai Cutter
+sin campo	Lightning Bolt
+sin campo	Lightning Cutter Combo
+sin campo	Lightning Cutter One Flash
+sin campo	Lightning Cutter Seal
+sin campo	Lightning Cutter Two Sequential Crashes
+sin campo	Lightning Cutter: Double Lightning Quake
+sin campo	Lightning Cutter: One Apex
+sin campo	Lightning Cutter: Swift
+sin campo	Lightning Cutter: Twin Drilling Lights
+sin campo	Lightning Dragon Tornado
+sin campo	Lightning Flash
+sin campo	Lightning Flash (Game)
+sin campo	Lightning Flash Attack: Flight
+sin campo	Lightning Flash Lion Combo
+sin campo	Lightning Flash Palm
+sin campo	Lightning Flash Sword
+sin campo	Lightning Kunai
+sin campo	Lightning Oppression Horizontal
+sin campo	Lightning Oppression Horizontal Chop
+sin campo	Lightning Release Chakra Mode
+sin campo	Lightning Release Co-Operation: Thunder Bomb
+sin campo	Lightning Release Wall
+sin campo	Lightning Release: Black Thunder
+sin campo	Lightning Release: Depth Charge
+sin campo	Lightning Release: Double Lariat
+sin campo	Lightning Release: Electric Shock Needles
+sin campo	Lightning Release: Elekiter
+sin campo	Lightning Release: Lariat
+sin campo	Lightning Release: Lighting Flash
+sin campo	Lightning Release: Lightning Beast Tracking Fang
+sin campo	Lightning Release: Lightning Bind
+sin campo	Lightning Release: Lightning Bullet
+sin campo	Lightning Release: Lightning Fang
+sin campo	Lightning Release: Lightning Flash
+sin campo	Lightning Release: Lightning Quake Flash
+sin campo	Lightning Release: Lightning Rod
+sin campo	Lightning Release: Lightning Slash
+sin campo	Lightning Release: Lightning Violent Soak
+sin campo	Lightning Release: Overdrive
+sin campo	Lightning Release: Pulverising Lightning Rod
+sin campo	Lightning Release: Purple Electricity
+sin campo	Lightning Release: Reverse Lift
+sin campo	Lightning Release: Shadow Clone Technique
+sin campo	Lightning Release: Thunder
+sin campo	Lightning Release: Thunder Gate
+sin campo	Lightning Release: Thunder Wedge
+sin campo	Lightning Release: Thunderclap Wave
+sin campo	Lightning Release: Thunderstorm
+sin campo	Lightning Release: Tiger Scissors
+sin campo	Lightning Release: Whip Dance of Fools
+sin campo	Lightning Speed (Kakashi)
+sin campo	Lightning Speed (Minato)
+sin campo	Lightning Straight
+sin campo	Lightning Surge
+sin campo	Lightning Sword
+sin campo	Lightning Tackle
+sin campo	Lightning Thrust
+sin campo	Lightning Transmission
+sin campo	Lightning Water Dragon Bullet
+sin campo	Lightning Wood Flow Palm
+sin campo	Like a Whirlwind
+sin campo	Limbo: Border Jail
+sin campo	Limbo: Tengai Shinsei
+sin campo	Limelight
+sin campo	Lion Combo
+sin campo	Lion Flame Bullet
+sin campo	Little Toe Attack
+sin campo	Living Corpse Reincarnation
+sin campo	Localised Reincarnation Explosion
+sin campo	Long Range Mind's Eye of the Kagura
+sin campo	Long-Distance Bombing
+sin campo	Longsword Ninja Art: Massacre Method Formation
+sin campo	Lorentz Gun
+sin campo	Love Roar
+sin campo	Mach Boomerang
+sin campo	Magatsuhi no Kami
+sin campo	Magnet Iron Grain Seal Palm
+sin campo	Magnet Ninja Art
+sin campo	Magnet Ninja Art: Electromagnetic Vision
+sin campo	Magnet Ninja Art: Infinite Meteors
+sin campo	Magnet Release: Body Control
+sin campo	Magnet Release: Conserving Bee Twin Blades
+sin campo	Magnet Release: Gold Dust Imperial Funeral Sending
+sin campo	Magnet Release: Lightning God Self
+sin campo	Magnet Release: Spiral Jet Black
+sin campo	Magnetic Iron Sand Sealing Blade
+sin campo	Mail Manipulation Technique
+sin campo	Majestic Attire: Susanoo
+sin campo	Mangekyō Sharingan (jutsu)
+sin campo	Mangekyō Shark Sword
+sin campo	Manipulated Shuriken Technique
+sin campo	Manipulated Shuriken Wire Binding
+sin campo	Manipulated Tools: Binding Meteor
+sin campo	Manipulated Tools: Blade Kick
+sin campo	Manipulated Tools: Deadly Spheres Strike
+sin campo	Manipulated Tools: Exploding Sphere
+sin campo	Manipulated Tools: Floating Blade Wall
+sin campo	Manipulated Tools: Gigantic Iron Ball
+sin campo	Manipulated Tools: Great Iron Lump
+sin campo	Manipulated Tools: Heavenly Chain Disaster
+sin campo	Manipulated Tools: Heavenly Steel Disaster
+sin campo	Manipulated Tools: One Thousand Blades Attack
+sin campo	Manipulated Tools: Spinning Swallow Show
+sin campo	Manipulated Tools: Steel Needles Wild Flower
+sin campo	Manipulated Tools: Ten Thousand Wild Heavenly Blades
+sin campo	Manipulated Tools: Thousand Blades Attack Performance
+sin campo	Manipulating Attack Blades
+sin campo	Manipulating Attack Blades Explosion
+sin campo	Manipulating Windmill Triple Blades
+sin campo	Many Hidden Shadow Snake Hands
+sin campo	Married Couple Combination: Adamantine Impact
+sin campo	Master and Student's Move
+sin campo	Maximum Entry
+sin campo	May Rain Blood River
+sin campo	Mayfly
+sin campo	Mayfly: Antlion
+sin campo	Mecha-Naruto Taijutsu Combo
+sin campo	Mechanical Eight Trigrams Formation
+sin campo	Mechanical Light Shield Block
+sin campo	Mechanical Wings
+sin campo	Medical Empress Gambler
+sin campo	Medical Mode
+sin campo	Medical Ninjutsu: Strong Flash
+sin campo	Medical Technique: Triple Unity of Death
+sin campo	Medical Water Release: Jellyfish
+sin campo	Medullary Cut
+sin campo	Melting Lightning Burst
+sin campo	Memory Blocking Technique
+sin campo	Memory Erasing Technique
+sin campo	Memory-Concealing Manipulative Sand Technique
+sin campo	Menacing Shark
+sin campo	Mental Resistance Technique
+sin campo	Meteorite Rasengan
+sin campo	Miasma Stroke
+sin campo	Middle-Aged Attack
+sin campo	Mifune-Style First Tachi: Blaze
+sin campo	Might Cyclone
+sin campo	Mimetic Insects: Crawl
+sin campo	Mind Body Confusion Technique
+sin campo	Mind Disturbance Dance Performance Technique
+sin campo	Mind Mystical Palm Transmission Technique
+sin campo	Mind Puppet Switch Cursed Seal Technique
+sin campo	Mind's Eye of the Kagura
+sin campo	Mingling Arm Flying Thrust
+sin campo	Mini-Rasenshuriken
+sin campo	Miniature Tailed Beast Ball Sniper Shot
+sin campo	Mirrored Sudden Attacker Technique
+sin campo	Missile
+sin campo	Mist Servant Technique
+sin campo	Molten Earth Wild Eruption Technique
+sin campo	Molten Wave
+sin campo	Monkey Flame Arson
+sin campo	Monkey Rock
+sin campo	Monstrous Sand Arm
+sin campo	Monstrous Sand Arm: Breakthrough
+sin campo	Monstrous Sand Arm: Gripping Crush
+sin campo	Moonlight
+sin campo	Morning Moon
+sin campo	Morning Peacock
+sin campo	Mortality of All Creation
+sin campo	Mountain Face
+sin campo	Mouse Hairball
+sin campo	Mud Release: Bottomless Mud Hole
+sin campo	Mud Release: Landslide
+sin campo	Mud Release: Mud Doll
+sin campo	Mud Release: Muddy Water Wall
+sin campo	Mudshot Technique
+sin campo	Multiple Connected Feet
+sin campo	Multiple Connected Fists: Rakshasa
+sin campo	Multiple Connected Whirlwinds
+sin campo	Multiple Lotus Nonself Connected Cannons
+sin campo	Multiple Shadow Clone Technique: Lightning Cutter
+sin campo	Multiple Shadows Attack Combo
+sin campo	Multiple Smoke Clone
+sin campo	Multiple String Light Formation
+sin campo	Mysterious Storm Technique
+sin campo	Mystic Safety Bell Seal: Release
+sin campo	Nadeshiko-Style Deep Crimson Dance Performance
+sin campo	Nadeshiko-Style Hardliner Gale Fist
+sin campo	Nadeshiko-Style Hardliner Revolving Cut
+sin campo	Nagi Snake Tail
+sin campo	Naraka Path
+sin campo	Narutimate Blaster
+sin campo	Narutimate Tornado
+sin campo	Naruto Beam
+sin campo	Naruto Cannon
+sin campo	Naruto Punch
+sin campo	Naruto Region Combo
+sin campo	Naruto Uzumaki Combo
+sin campo	Naruto Uzumaki Combo Attack
+sin campo	Naruto Uzumaki Five Thousand Combo
+sin campo	Naruto Uzumaki Spiralling Combo
+sin campo	Naruto Uzumaki Two Thousand Combo
+sin campo	Naruto Uzumaki's Shinobi Handbook (Ultimate Ninja 3)
+sin campo	Naruto Uzumaki's Shinobi Handbook (Ultimate Ninja Storm)
+sin campo	Naruto and Shion's Super Chakra Rasengan
+sin campo	Needle Hell
+sin campo	Negative Emotions Sensing
+sin campo	New Naruto Uzumaki Combo
+sin campo	New: Summoning Three-Way Deadlock
+sin campo	Newly Invented: Lightning Swift Rasengan
+sin campo	Nice Guy Pose
+sin campo	Night Guy
+sin campo	Night Phoenix
+sin campo	Nine-Tailed Fox Barrage
+sin campo	Nine-Tailed Fox Rapid Combo
+sin campo	Nine-Tailed Naruto Wild Attack
+sin campo	Nine-Tails Beam
+sin campo	Nine-Tails Chakra Bomb
+sin campo	Nine-Tails Chakra Mode
+sin campo	Nine-Tails Surge
+sin campo	Nine-Tails Swirling Orbs
+sin campo	Nine-Tails Twister
+sin campo	Nine-Tails' Claw: Fission
+sin campo	Nine-Tails' Claw: Great Rampage
+sin campo	Nine-Tails' Power
+sin campo	Ninja Art: Bare-Handed Blade Block
+sin campo	Ninja Art: Dance of the Snowy Cherry Blossom
+sin campo	Ninja Art: Fierce Dragon Palm
+sin campo	Ninja Art: Hollow Deception Projection
+sin campo	Ninja Art: Hurricane
+sin campo	Ninja Art: New Moon Flower Wheel
+sin campo	Ninja Art: Ten Thousand Flowers Profusion
+sin campo	Ninja Tools Barrier: Reverse Fish Scales Formation
+sin campo	Ninja Wolfsbane
+sin campo	Ninken Ninja Art: Dance of the Dust Cloud
+sin campo	Ninken Ninja Art: Hound Clone
+sin campo	Ninshū Flame
+sin campo	Noisy Riot: Super Beast Imitating Drawing Picture Scroll
+sin campo	Nose Water Tree
+sin campo	Nosedive
+sin campo	Nuibari: Fall
+sin campo	Nunchaku Combo
+sin campo	Object Manipulation Technique
+sin campo	Oblique Shadow Slash
+sin campo	Octopus Hug
+sin campo	Octopus Leg Clone Technique
+sin campo	Offering Flowers Funeral
+sin campo	Offsetting Sound
+sin campo	Omnipotence
+sin campo	One Thousand Years of Death
+sin campo	One's Own Life Reincarnation
+sin campo	One-Man Front Lotus
+sin campo	Oneself's Rule
+sin campo	Onikuma Clan's Hijutsu
+sin campo	Opening and Closing of the Universe
+sin campo	Orbs of Light
+sin campo	Order of Glamour
+sin campo	Origami Replacement Technique
+sin campo	Origami Skewer
+sin campo	Origin of Ninshū
+sin campo	Orochimaru's Juinjutsu
+sin campo	Orochimaru-Style Body Replacement Technique
+sin campo	Ostrich Aerial
+sin campo	Ostrich Meteor Blast
+sin campo	Ostrich Rising Dragon Bullet
+sin campo	Ostrich Whirlwind Attack
+sin campo	Outcry of Earth
+sin campo	Outer Path
+sin campo	Overwhelm: Rasengan
+sin campo	Overwind Raid
+sin campo	Owl Drop
+sin campo	Owl Guardian Pursuit
+sin campo	Pachinko Technique
+sin campo	Pacification of the Grounds
+sin campo	Pair of Maidens
+sin campo	Pair's Kamui
+sin campo	Palm Bottom
+sin campo	Palm Wave
+sin campo	Pampas
+sin campo	Paper Chakram
+sin campo	Paper Clone
+sin campo	Paper Drizzle
+sin campo	Paper Person of God Technique
+sin campo	Paper Shuriken
+sin campo	Parachute
+sin campo	Paralysing Flute Genjutsu
+sin campo	Paralyzing Chakra Field
+sin campo	Parasite Clone
+sin campo	Parasite Demon Demolition Technique
+sin campo	Parasite Technique
+sin campo	Parasitic Bugs
+sin campo	Parasitic Destruction Insect Fang
+sin campo	Parasitic Destruction Insect Technique
+sin campo	Parasitic Destruction Insects: Arrowhead Swarm
+sin campo	Parasitic Destruction Insects: Bind
+sin campo	Parasitic Destruction Insects: Eclipse
+sin campo	Parasitic Destruction Insects: Hail
+sin campo	Parasitic Destruction Insects: Hollow
+sin campo	Parasitic Destruction Insects: Pupa
+sin campo	Parasitic Destruction Insects: Round Mass
+sin campo	Parasitic Destruction Insects: Spear
+sin campo	Parasitic Destruction Insects: Whirl
+sin campo	Parasitic Giant Insect — Bug Bite
+sin campo	Parent and Child Rasengan
+sin campo	Partial Multi-Size Leg Technique
+sin campo	Partial Multi-Size Technique
+sin campo	Partial Super Multi-Size Technique
+sin campo	Passing Fang
+sin campo	Past Vision Sharing
+sin campo	Peacock Whirlwind
+sin campo	Peacock Whirlwind Formation
+sin campo	Peerless Great Flame Bullet
+sin campo	Peerless Great Wind Formation
+sin campo	Peerless Hurricane Formation
+sin campo	Peony Snow
+sin campo	Peregrine Falcon Drop
+sin campo	Perfume Spray
+sin campo	Petal Diversion: Chakra Rope
+sin campo	Petal Diversion: Flower Fireworks
+sin campo	Petal-Dancing Flower Garden
+sin campo	Pheasant Hunter
+sin campo	Piercing Burning Emotions
+sin campo	Piercing Cloud Spear
+sin campo	Piercing Funeral Foot
+sin campo	Piercing Separation Spring
+sin campo	Piercing Showers
+sin campo	Piercing Stab
+sin campo	Pinching Rage: Rasengan
+sin campo	Piston Fist
+sin campo	Piston Fist: Style One
+sin campo	Piston Fist: Style Zero
+sin campo	Planetary Rasengan
+sin campo	Plasma Ball
+sin campo	Poison Cloud
+sin campo	Poison Cloud Technique
+sin campo	Poison Missile
+sin campo	Poison Mist
+sin campo	Poison Mist Hell: Hundred Continuous Firing
+sin campo	Poison Mist Needle Shot
+sin campo	Poison Moth Genjutsu
+sin campo	Poison Senbon
+sin campo	Poisonous Claw
+sin campo	Possession
+sin campo	Power Bomb
+sin campo	Power of the Hokage
+sin campo	Power of the Sage
+sin campo	Prepared Needle Shot
+sin campo	Prepared Puppet: Eight Waves of Needles
+sin campo	Pressure Points of Harm and Death
+sin campo	Pressurisation
+sin campo	Preta Path
+sin campo	Prison Flame Funeral
+sin campo	Prison Gate Palm Bottom
+sin campo	Prisoner Cursed Seal
+sin campo	Problem Children of the Academy
+sin campo	Projection Technique
+sin campo	Protecting Eight Trigrams One Hundred Twenty-Eight Palms
+sin campo	Protecting Eight Trigrams Sixty-Four Palms
+sin campo	Protective Cloth Dome
+sin campo	Protective Sphere of Light
+sin campo	Psycho Mind Transmission
+sin campo	Pulverisation
+sin campo	Puppet Curse
+sin campo	Puppet Performance: One in Body and Soul
+sin campo	Puppet Performance: Skilful Achievement with a Human Body
+sin campo	Puppet Reincarnation
+sin campo	Puppet Scatter Shot
+sin campo	Puppet Smoke Bombs
+sin campo	Puppet Technique
+sin campo	Puppet Technique: Bishamon
+sin campo	Puppet Technique: Combo Attack
+sin campo	Puppet Technique: Heavy Blade Warehouse
+sin campo	Puppet Technique: Prosthetic Arm Senbon
+sin campo	Puppet Technique: Spear
+sin campo	Puppet Technique: Sword
+sin campo	Puppet Water Release: Dance of Mystic Rain
+sin campo	Puppet White Attack
+sin campo	Puppet-Cursing Sphere
+sin campo	Puppet: Burning Blade
+sin campo	Puppet: Corpse Crow
+sin campo	Puppet: Dance of the Cherry Blossom
+sin campo	Puppet: Degeneration
+sin campo	Puppet: Demon Castle Mask
+sin campo	Puppet: Early Summer Rain
+sin campo	Puppet: Father and Mother
+sin campo	Puppet: Inexhaustible Explosive Blades
+sin campo	Puppet: Iron Sand Prison Mass
+sin campo	Puppet: Revolving Blade Heavenly Drill
+sin campo	Puppet: Rotation Attack
+sin campo	Puppet: Shadow Actor
+sin campo	Puppet: Spewing Bullet
+sin campo	Puppet: Spring Punishing Strike
+sin campo	Pure Land of Paradise
+sin campo	Quaking Leg
+sin campo	Quarantine Wall
+sin campo	Quicksand Waterfall Flow: Poison
+sin campo	Rabbit Hair Needle
+sin campo	Raging Pounce
+sin campo	Raging Snakes
+sin campo	Raging Thunder
+sin campo	Rain of Spiders
+sin campo	Rampaging Barrage
+sin campo	Rapid Fire
+sin campo	Rasengan
+sin campo	Rasengan Connection
+sin campo	Rasengan: "Ensemble"
+sin campo	Rasengan: "Unison"
+sin campo	Rasengan: "Uzuhiko"
+sin campo	Rasengan: Aerial Attack
+sin campo	Rasengan: Crown of the Head
+sin campo	Rasengan: Flash
+sin campo	Rasengan: Hail
+sin campo	Rasengan: Nosedive
+sin campo	Rasengan: Parachute
+sin campo	Rasenshuriken: Orange: Pursuit Attack
+sin campo	Ravaging Chakra Knives
+sin campo	Red Chakra
+sin campo	Red Flash
+sin campo	Red Orbs
+sin campo	Red Secret Technique: Machinery Triangles
+sin campo	Red Secret Technique: Performance of a Hundred Puppets
+sin campo	Red Secret Technique: Red Sea
+sin campo	Red-Banded Snake
+sin campo	Reflection
+sin campo	Regeneration Ability
+sin campo	Repent!
+sin campo	Repulsion Technique
+sin campo	Resonance Blast
+sin campo	Resonating Echo Drill
+sin campo	Retreating Tear Sever
+sin campo	Return of the Devil
+sin campo	Reverse Four Symbols Sealing
+sin campo	Reverse Lotus
+sin campo	Reverse Mist Beheading
+sin campo	Reverse Scale
+sin campo	Reverse Summoning Technique
+sin campo	Reverse White Secret Technique: The Uematsu Collection of Ten Puppets
+sin campo	Reversible Technique
+sin campo	Revival Fist
+sin campo	Revolt of the Demon World
+sin campo	Revolving Blade Dance
+sin campo	Revolving Throw
+sin campo	Right Pinching Melody
+sin campo	Righteous Fist Thrust
+sin campo	Rinne Six Paths
+sin campo	Rising Bomber
+sin campo	Rising Sun
+sin campo	Rising Thorn
+sin campo	Rivalling Wills
+sin campo	Roaring Run: Great Strength Ice Strike
+sin campo	Rock Armour
+sin campo	Rock Avalanche Formation
+sin campo	Rock Hive
+sin campo	Rocket Rasengan
+sin campo	Rockslide Genjutsu
+sin campo	Root Explosive Entombment
+sin campo	Rope Escape Technique
+sin campo	Rotating Destruction Slash
+sin campo	Rotating Ferocious Wind
+sin campo	Rotating Funeral
+sin campo	Rough Rampage
+sin campo	Rough Sea Barrier
+sin campo	Rough Sea Splash
+sin campo	Round Moon
+sin campo	Ruining Sand Waterfall Burial
+sin campo	Rumoured Endeavour Star
+sin campo	Runt Ball Rasengan
+sin campo	Runway Booster
+sin campo	Rupture
+sin campo	Ryūmyaku Chakra Control
+sin campo	Ryūmyaku: Great Dragon Fire
+sin campo	Ryūmyaku: Super Great Dragon Fire Technique
+sin campo	Sadistic Combination
+sin campo	Sage Art Wood Release: True Several Thousand Hands
+sin campo	Sage Art: Amphibian Technique
+sin campo	Sage Art: Big Ball Spiralling Drop: Instant Lightning
+sin campo	Sage Art: Five Fire Gods' Fan of Flames: True Fire
+sin campo	Sage Art: Frog Call Spiral
+sin campo	Sage Art: Great Snake Lightning
+sin campo	Sage Art: Great Snake Lightning: White Snake
+sin campo	Sage Art: Ink-Splatter Rasenshuriken
+sin campo	Sage Art: Lava Release Rasenshuriken
+sin campo	Sage Art: Lightning Cage Border Jail
+sin campo	Sage Art: Magnet Release Rasengan
+sin campo	Sage Art: Many Ultra-Big Ball Spiralling Serial Spheres
+sin campo	Sage Art: Scattering Rage Technique
+sin campo	Sage Art: Storm Release Light Fang
+sin campo	Sage Art: Super Tailed Beast Rasenshuriken
+sin campo	Sage Art: Wood Release: Ground Pulse
+sin campo	Sage Art: Wood Release: Wood Dragon Dance Performance
+sin campo	Sage Combo
+sin campo	Sage Mode
+sin campo	Sage Transformation
+sin campo	Sakura Blizzard Technique
+sin campo	Sakura Special Shuriken Throwing Technique
+sin campo	Samehada Colliding Explosion
+sin campo	Samehada Wild Dance
+sin campo	Samehada's Gonna Shank Ya!
+sin campo	Samurai Sabre Technique
+sin campo	Sand Binding Coffin
+sin campo	Sand Binding Prison
+sin campo	Sand Blade Double Attack
+sin campo	Sand Body
+sin campo	Sand Bullet
+sin campo	Sand Castle Wolf Horn
+sin campo	Sand Clone
+sin campo	Sand Cloud
+sin campo	Sand Cloud Circle
+sin campo	Sand Cloud Dancing Rasengan
+sin campo	Sand Cloud Dark Coffin
+sin campo	Sand Cruel Pursuit Interment
+sin campo	Sand Drizzle
+sin campo	Sand Encampment Wall
+sin campo	Sand Formation Combo
+sin campo	Sand Hail
+sin campo	Sand Hell
+sin campo	Sand Lightning Needles
+sin campo	Sand Mesh
+sin campo	Sand Pillar
+sin campo	Sand Prison Spear Attack
+sin campo	Sand Restraining Technique
+sin campo	Sand Shuriken
+sin campo	Sand Spear
+sin campo	Sand Stream
+sin campo	Sand Swift Spear Attack
+sin campo	Sand Sword
+sin campo	Sand Taijutsu Tsunami
+sin campo	Sand Waterfall Funeral
+sin campo	Sand Waterfall Imperial Funeral
+sin campo	Sand Waterfall Mass Attack
+sin campo	Sand Waterfall Mass Defence
+sin campo	Sand Whip
+sin campo	Sandstone Fist
+sin campo	Sandstorm Barrier
+sin campo	Sannin Mode
+sin campo	Sasuke Uchiha's Space–Time Dōjutsu
+sin campo	Scale Fragment
+sin campo	Scale Powder
+sin campo	Scale Powder Blasting
+sin campo	Scale Senbon
+sin campo	Scale Wrapping Rotating Flight
+sin campo	Scarlet Invitation
+sin campo	Scattering Tailed Beast Balls
+sin campo	Scent Blossom Colouring
+sin campo	Scent of Illusionary Flowers Technique
+sin campo	Scientific Ninja Tool: Ever-Changing
+sin campo	Scientific Ninja Tool: Orca and Powerful Breath
+sin campo	Scientific Ninja Tool: Purple Electricity
+sin campo	Scorch Release: Extremely Steaming Murder
+sin campo	Scorch Release: Fireball Barrage
+sin campo	Scorch Release: Fireball Dance
+sin campo	Scorch Release: Halo Hurricane Jet Black Arrow Style Zero
+sin campo	Scorching Heat Sand Binding Coffin
+sin campo	Scorching River Great Eruption
+sin campo	Scroll Communication Technique
+sin campo	Sea of Trees Erosion
+sin campo	Sealed Iron Wall
+sin campo	Sealing Tag Barrier
+sin campo	Sealing Technique: Black Aura
+sin campo	Sealing Technique: Five Elements
+sin campo	Sealing Technique: Four Limbs Weighting Seal
+sin campo	Sealing Technique: Lion Closing Roar
+sin campo	Sealing Technique: Octopus Hold
+sin campo	Sealing Technique: Release
+sin campo	Sealing Technique: Rōen Kodon
+sin campo	Sealing Technique: Spirit Sealing
+sin campo	Sealing Technique: Vitality Seal Formation
+sin campo	Sealing Trap Explosion
+sin campo	Seasickness Fist
+sin campo	Secret Anaesthesia
+sin campo	Secret Ingredient
+sin campo	Secret Sword: Flowing Shadow
+sin campo	Secret Sword: Moonlight
+sin campo	Secret Sword: Snowstorm Beheading
+sin campo	Secret Taijutsu: Super Fire Release Illusion Great Shuriken Two-Stage Technique
+sin campo	Secret Taijutsu: Wild Stone Dance Flame Killing Kunai Endless Style Multi-Shot Technique
+sin campo	Secret Technique Stone Needles
+sin campo	Secret Technique: Insect Arm
+sin campo	Secret Technique: Insect Bog
+sin campo	Secret Technique: Insect Sphere
+sin campo	Secret Technique: Insect Tornado
+sin campo	Secret Technique: Insect Wall
+sin campo	Secret Technique: Sealing Release
+sin campo	Secret Technique: Summoning: Mugen Castle
+sin campo	Secret Technique: Tree Blood Barrier
+sin campo	Self-Cursing Seal
+sin campo	Self-Destruction
+sin campo	Self-Repairing Barrier
+sin campo	Self-Seal Technique
+sin campo	Self-Taught: Instant Attack
+sin campo	Self-Taught: Youth Kick
+sin campo	Sensing Barrier
+sin campo	Sensing Barrier Pass Technique
+sin campo	Sensing Hexagram Seal
+sin campo	Sensing Sand Sphere
+sin campo	Sensing Transmission
+sin campo	Sensing Water Sphere
+sin campo	Serial Kick
+sin campo	Seven Heavens Breathing Method
+sin campo	Seven Lightnings of the Heavenly Realm
+sin campo	Seven Swords of the Bloody Mist
+sin campo	Seven-Coloured Rasengan
+sin campo	Severed Inscription
+sin campo	Severed Land
+sin campo	Sexy Reverse Harem Technique
+sin campo	Sexy Technique: Pole Dance and Nice Body
+sin campo	Sexy: Boy on Boy Technique
+sin campo	Sexy: Girl on Girl Technique
+sin campo	Shadow Arms
+sin campo	Shadow Bind Combo
+sin campo	Shadow Bind Technique: Check
+sin campo	Shadow Bind: Crush
+sin campo	Shadow Clone Charging Bullet
+sin campo	Shadow Clone Elite Bullet
+sin campo	Shadow Clone Kick
+sin campo	Shadow Clone Roundhouse Kick
+sin campo	Shadow Clone: Great Rotation
+sin campo	Shadow Clone: Super Tailed Beast Rasenshuriken
+sin campo	Shadow Clone: Twin Lightning Cutter
+sin campo	Shadow Clone: Upper
+sin campo	Shadow Demon Binding Technique
+sin campo	Shadow Gathering Technique
+sin campo	Shadow Human Bullet Tank
+sin campo	Shadow Imitation Shadow Bind Technique
+sin campo	Shadow Imitation Shuriken Technique
+sin campo	Shadow Imitation Technique: Ryūō
+sin campo	Shadow Network Technique
+sin campo	Shadow Pressure Palm Technique
+sin campo	Shadow Rope Technique
+sin campo	Shadow Senbon
+sin campo	Shadow Sewing Technique: Piece Set
+sin campo	Shadow Sewing Technique: Round Shadow
+sin campo	Shadow Sheep Cloud Technique
+sin campo	Shadow Shuriken Technique
+sin campo	Shadow Smokescreen Technique
+sin campo	Shadow Stabbing Technique
+sin campo	Shadow Stabbing Technique: Narigin
+sin campo	Shadow Stroke
+sin campo	Shadow Sword
+sin campo	Shadow of the Dancing Leaf
+sin campo	Shape Transformation: Pressure
+sin campo	Shape Transformation: Strike
+sin campo	Shapeshifting Technique
+sin campo	Sharingan: Negative Confusion
+sin campo	Shark-Slaying Slash
+sin campo	Sharp Hair Spear: Might
+sin campo	Shield of Sand
+sin campo	Shifting Body Technique
+sin campo	Shin Uchiha's Space–Time Dōjutsu
+sin campo	Shining Ostrich Kick
+sin campo	Shinra Tensei
+sin campo	Shock Wave Blossom
+sin campo	Shock Wave Thrust
+sin campo	Short Range Mind's Eye of the Kagura
+sin campo	Shrike
+sin campo	Shuriken: Double Knockdown Technique
+sin campo	Sickle Mist Technique
+sin campo	Sickle Weasel Explosion
+sin campo	Silent Fist
+sin campo	Silent Killing
+sin campo	Silver Wheel Reincarnation Explosion
+sin campo	Single Claw Bisection
+sin campo	Six Paths Chakra: Rebirth
+sin campo	Six Paths Sage Mode
+sin campo	Six Paths Senjutsu
+sin campo	Six Paths Technique
+sin campo	Six Paths Yang Power
+sin campo	Six Paths Yin Power
+sin campo	Six Paths of Pain
+sin campo	Six Paths — Chibaku Tensei
+sin campo	Six Paths: Cross Lantern
+sin campo	Six Paths: Five Balls
+sin campo	Six Paths: Flame Extinction Hand
+sin campo	Six Paths: Kunitsukami
+sin campo	Six Paths: Shinra Tenkyō
+sin campo	Six Paths: Super Tailed Beast Rasenshuriken
+sin campo	Six Paths: Super Truth-Seeking Serial Balls
+sin campo	Six Paths: True Several Rasenshuriken
+sin campo	Six Paths: Ultra-Big Ball Rasenshuriken
+sin campo	Six Red Yang Formation: Blazing Annihilation
+sin campo	Skewering Headbutt (Me)
+sin campo	Skewering Punishment
+sin campo	Sky Claw Double Scratch
+sin campo	Sky Shaking Fist
+sin campo	Sky Spiralling Drop
+sin campo	Sky-Slashing Wave
+sin campo	Slashing Bandages
+sin campo	Slashing Handling Punishment
+sin campo	Slashing Shadow
+sin campo	Sleeping Snake Blade Slash
+sin campo	Slicing Crimson Wave
+sin campo	Slithering Snake Mode
+sin campo	Slug Crusher
+sin campo	Slug Great Division
+sin campo	Sly Mind Affect Technique
+sin campo	Small Package
+sin campo	Smell Sphere
+sin campo	Smoke Clone
+sin campo	Smoke Dragon
+sin campo	Smokescreen
+sin campo	Snake (jutsu)
+sin campo	Snake Charmer Technique
+sin campo	Snake Clone Technique
+sin campo	Snake Mouth Bind
+sin campo	Snake Mouth Poison Mist Technique
+sin campo	Snake Reconnection Technique
+sin campo	Snake Skin Sword Stroke
+sin campo	Snake Spying Technique
+sin campo	Snake Steel Net
+sin campo	Snake Wild Strike
+sin campo	Soap Bubble Ninjutsu
+sin campo	Soap Bubble Slime
+sin campo	Soaring Bird Crusher
+sin campo	Soaring Shine Falling Bullet
+sin campo	Soaring Strings
+sin campo	Soaring Swallow Stepping Foot
+sin campo	Soft Neck Throw
+sin campo	Soft Physique Modification
+sin campo	Sonic Blast
+sin campo	Sonic Shock
+sin campo	Soul Hunting
+sin campo	Soulbane
+sin campo	Soul–Body Separation Technique
+sin campo	Sound Four's Cursed Seals
+sin campo	Sound Four: Summoning: Four Beasts Encirclement Formation
+sin campo	Space–Time Ninjutsu: Godspeed
+sin campo	Space–Time Technique Formula: Underworld Turnover
+sin campo	Space–Time: Spiralling Serial Spheres
+sin campo	Spear Attack Shining Horn
+sin campo	Spear of Heaven Nine-Tails Beam
+sin campo	Special Attack Rasengan
+sin campo	Spider Cocoon
+sin campo	Spider Drop
+sin campo	Spider Scatter Technique
+sin campo	Spider Sticking Spit
+sin campo	Spider Sticky Gold
+sin campo	Spider War Bow: Terrible Split
+sin campo	Spider Web Area
+sin campo	Spider Web Flower
+sin campo	Spider Web Unrolling
+sin campo	Spike Rain
+sin campo	Spiked Human Bullet Tank
+sin campo	Spindle Formation
+sin campo	Spinning Snake Thorn
+sin campo	Spinning Top Swing
+sin campo	Spiral Boruto Storm
+sin campo	Spiral Lotus
+sin campo	Spiralling Absorption Sphere
+sin campo	Spiralling Bullet
+sin campo	Spiralling Combo
+sin campo	Spiralling Flash Super Round Dance Howl Style Three
+sin campo	Spiralling Great Fire Sphere
+sin campo	Spiralling Ring
+sin campo	Spiralling Serial Spheres
+sin campo	Spiralling Tower Technique
+sin campo	Spirit Foot
+sin campo	Spirit Reflection Technique
+sin campo	Spirit Transformation Soul Killing Technique
+sin campo	Spontaneous Tree Summoning
+sin campo	Spore Technique
+sin campo	Stagnate Snake Confinement
+sin campo	Stake Chains
+sin campo	Starch Syrup Binding Rope
+sin campo	Starch Syrup Gun
+sin campo	Stealth Snake Hand
+sin campo	Steam Dash
+sin campo	Steaming Danger Tyranny
+sin campo	Steaming Danger Tyranny: Sleeve Cutter
+sin campo	Steaming Danger Tyranny: Steaming Danger Explosion
+sin campo	Steel Blades Technique
+sin campo	Steel Release: Impervious Armour
+sin campo	Steel Release: Steel Projectile
+sin campo	Steel Release: Steel Shield Technique
+sin campo	Sticky Bite
+sin campo	Stomach Reflection
+sin campo	Stone Pillar Destruction
+sin campo	Storm Release: Azure Eagle Blade
+sin campo	Strange Mask Exploding Flame
+sin campo	Strange Transmission Distant Shadow
+sin campo	Strength of a Hundred Seal
+sin campo	Strengthening Prescription: Chakra Injection
+sin campo	String Light Formation
+sin campo	Strong Fist
+sin campo	Strong Sword: Helmet Breaking
+sin campo	Student and Teacher: Rasengan
+sin campo	Substitute Technique
+sin campo	Successive Shots Iron Sand Drizzle
+sin campo	Successive Shots Sand Drizzle
+sin campo	Suicide Bombing Clone
+sin campo	Sukunahikona
+sin campo	Sukunahikona: Canopy Box Drop
+sin campo	Sukunahikona: Chaos Bloom
+sin campo	Sukunahikona: God Hunter
+sin campo	Sukunahikona: Instant Appearance
+sin campo	Sukunahikona: Mighty Thrashing
+sin campo	Sukunahikona: Rain of Early Summer
+sin campo	Sukunahikona: Rapid Succession
+sin campo	Sukunahikona: Scale Fragment
+sin campo	Summoning Rinnegan
+sin campo	Summoning Technique — Fall
+sin campo	Summoning: Blue Snake Ring Prison
+sin campo	Summoning: Crushing Toad Stomach
+sin campo	Summoning: Dual-Headed Snakes
+sin campo	Summoning: Fan Dance Drop
+sin campo	Summoning: Fiddler Crab
+sin campo	Summoning: Food Cart Destroyer Technique
+sin campo	Summoning: Giant Clam: Boiling Break
+sin campo	Summoning: Ibuse
+sin campo	Summoning: Ibuse Poisoning
+sin campo	Summoning: Impure World Reincarnation Hokage
+sin campo	Summoning: Kamatari
+sin campo	Summoning: Katsuyu
+sin campo	Summoning: Lightning Flash Blade Creation
+sin campo	Summoning: Log Rolling
+sin campo	Summoning: Nine-Tails
+sin campo	Summoning: Quick Beheading Dance
+sin campo	Summoning: Quintuple Rashōmon
+sin campo	Summoning: Rashōmon Hell
+sin campo	Summoning: Ten-Tails
+sin campo	Summoning: Toad Shop Technique
+sin campo	Summoning: Triple Rashōmon
+sin campo	Summoning: True Fire of the Flaming Mountain
+sin campo	Super Beast Flying Combo
+sin campo	Super Beast Flying Hammer
+sin campo	Super Beast Imitating Drawing: A Hundred Demons Wandering at Night
+sin campo	Super Beast Imitating Drawing: Armour Collection
+sin campo	Super Beast Imitating Drawing: Dragon
+sin campo	Super Beast Imitating Drawing: Flight
+sin campo	Super Beast Imitating Drawing: White Sketch
+sin campo	Super Compression Rasengan
+sin campo	Super Excellent Hyper Attack
+sin campo	Super Fang Wolf Fang
+sin campo	Super God Imitating Drawing
+sin campo	Super Inner Sakura
+sin campo	Super Light Foot
+sin campo	Super Mini-Tailed Beast Ball
+sin campo	Super Multi-Size Technique
+sin campo	Super Open Hand Slap
+sin campo	Super Pressure
+sin campo	Super Revival Fist
+sin campo	Super Tailed Beast Big Ball Rasenshuriken
+sin campo	Super-Ultra-Big Ball Rasengan
+sin campo	Super: Human Bullet Tank
+sin campo	Superb Turn
+sin campo	Supercooled Water Technique
+sin campo	Supervibrato Lightning Release Swords
+sin campo	Supreme Ultimate Rasengan
+sin campo	Surging Fire Wild Dance
+sin campo	Susanoo
+sin campo	Susanoo: Attack
+sin campo	Susanoo: Blade of Yachihoko
+sin campo	Susanoo: Captive Slash
+sin campo	Susanoo: Chidori
+sin campo	Susanoo: Crush
+sin campo	Susanoo: Dance of Two Swords
+sin campo	Susanoo: Dance of the Sword
+sin campo	Susanoo: Destruction
+sin campo	Susanoo: Fist
+sin campo	Susanoo: Great Fireball Technique
+sin campo	Susanoo: Kamui Lightning Cutter
+sin campo	Susanoo: Lightning Battle Formation
+sin campo	Susanoo: Lightning Flame Flash
+sin campo	Susanoo: Rotating Flame
+sin campo	Susanoo: Sever
+sin campo	Susanoo: Slash
+sin campo	Susanoo: Smash
+sin campo	Susanoo: Tear
+sin campo	Susanoo: Tsukumo
+sin campo	Susanoo: Twin Flames
+sin campo	Susanoo: Twin Gods Lightning Advent
+sin campo	Swarming Art
+sin campo	Sword Combo
+sin campo	Sword of Kagutsuchi
+sin campo	Sword of Kagutsuchi: Sever
+sin campo	Sword of Kagutsuchi: Stabbing Flame
+sin campo	Sword of Kagutsuchi: Violent
+sin campo	Sword of Kusanagi: Blades from All Directions
+sin campo	Sword of Kusanagi: Chidori Katana
+sin campo	Sword of Kusanagi: Hawk Flash
+sin campo	Sword of Kusanagi: Longsword of the Sky
+sin campo	Sword of Kusanagi: One-Stab Death
+sin campo	Sword of Nunoboko: Mow
+sin campo	Sword of Totsuka: Serial Slashes
+sin campo	Sword of Totsuka: Slashing Rise
+sin campo	Sōshūga
+sin campo	Tail Chasing Fang Fang Rotating Fang
+sin campo	Tail Path Foolishness
+sin campo	Tail Releasing Method
+sin campo	Tail Sweep
+sin campo	Tailed Beast Ball
+sin campo	Tailed Beast Ball Rasenshuriken
+sin campo	Tailed Beast Chakra Arms
+sin campo	Tailed Beast Combo
+sin campo	Tailed Beast Eight Twists
+sin campo	Tailed Beast Flash Bullet
+sin campo	Tailed Beast Full Charge
+sin campo	Tailed Beast Heavy Cannon
+sin campo	Tailed Beast Lariat
+sin campo	Tailed Beast Planetary Rasenshuriken
+sin campo	Tailed Beast Rasengan
+sin campo	Tailed Beast Removal Technique
+sin campo	Tailed Beast Sealing
+sin campo	Tailed Beast Seventeen Whirlwinds Attack
+sin campo	Tailed Beast Spiralling Double: Style One
+sin campo	Tailed Beast Tail
+sin campo	Tailed Beast Telepathy
+sin campo	Tailed Beast Transfer Technique
+sin campo	Taisa's Transformation Technique
+sin campo	Takamimusubinokami
+sin campo	Takemikazuchi
+sin campo	Takigakure Style: Watercutting Sword
+sin campo	Takigakure Whirlwind
+sin campo	Tatami Return
+sin campo	Team-work is Outstanding
+sin campo	Tearing Air Heavenly Light Slashing Flash Style Zero
+sin campo	Tearing Blade
+sin campo	Tearing Fang
+sin campo	Teleportation Seal
+sin campo	Telescope Technique
+sin campo	Temporal Rewind
+sin campo	Temporary Paralysis Technique
+sin campo	Ten Directions
+sin campo	Ten-Finger Drilling Bullets
+sin campo	Ten-Tails Fission
+sin campo	Tengai Shinsei: Pierce
+sin campo	Tenhōjimetsu
+sin campo	Tenketsu Blocking Strikes
+sin campo	Tenpenchii
+sin campo	Tenrō-Style Ninjutsu: Beast-Human Transformation Technique
+sin campo	The Great Sakura
+sin campo	The Immortals Rushing Madly Ahead
+sin campo	The Inheritance of the Will of Fire
+sin campo	The Red-Hot Habanero
+sin campo	Thick Steam Flow Technique
+sin campo	Thistle
+sin campo	Thorn
+sin campo	Thorn Explosion
+sin campo	Thousand Flashes Beheading Dance
+sin campo	Thousand Hands Manipulation Force
+sin campo	Thousand Hands Manipulation Force: Thrust
+sin campo	Thousand Needles of Death
+sin campo	Threaded Tree
+sin campo	Three Colouring
+sin campo	Three Demon Gods
+sin campo	Three-Seal Barrier
+sin campo	Three-Tailed Rasengan
+sin campo	Three-Tails Chakra: Release
+sin campo	Three-Tails Mini Clone
+sin campo	Three-Tails' Rampage
+sin campo	Thrusting Shark
+sin campo	Thunder Laser Scan
+sin campo	Thunder Sabre
+sin campo	Thunder of the Dead
+sin campo	Thunderclap Drill
+sin campo	Thunderswords Technique: Thunderbolt
+sin campo	Tiger Lily
+sin campo	Tight Binding Golden Chain Technique
+sin campo	Time Reservoir
+sin campo	Time-Release Technique
+sin campo	Toad Flatness — Shadow Manipulation Technique
+sin campo	Toad Oil Bullet
+sin campo	Toad Spying Technique
+sin campo	Toad Sword Beheading
+sin campo	Toad Three Slashes
+sin campo	Tongue Tooth Sticky Acid
+sin campo	Tonton Combo
+sin campo	Top Transformed Buddha
+sin campo	Torii Seal
+sin campo	Torn Castle
+sin campo	Tornado High
+sin campo	Tornado Lightning
+sin campo	Tornado Rasengan
+sin campo	Tornado of Water Technique: Magnum
+sin campo	Torsion Flower
+sin campo	Towards the Setting Sun
+sin campo	Tracking Crimson Bullet
+sin campo	Transcription Seal: Amaterasu
+sin campo	Transcription Seal: Izanagi
+sin campo	Transformation: Adamantine Staff
+sin campo	Transmission Wood
+sin campo	Transparent Escape Technique
+sin campo	Tree Climbing Practice
+sin campo	Trinity
+sin campo	Triple Strike: Breaking Through the Clouds
+sin campo	True Eight Trigrams Sixty-Four Palms
+sin campo	True Rasengan
+sin campo	True Reverse Lotus
+sin campo	True Sand Waterfall Funeral
+sin campo	True Several Thousand Hands: Spiralling Praying Palms
+sin campo	True Shadow Seizing Technique
+sin campo	True Sickle Weasel Technique
+sin campo	True: Supreme Ultimate Rasengan
+sin campo	True: Tailed Beast Rasenshuriken
+sin campo	Trump Card of Pair
+sin campo	Truth-Seeking Ball
+sin campo	Truth-Seeking Ball: Cycle
+sin campo	Truth-Seeking Body Flicker
+sin campo	Truth-Seeking Chaos Bullets
+sin campo	Truth-Seeking Kick
+sin campo	Truth-Seeking Ruined Earth
+sin campo	Truth-Seeking Scorched Earth
+sin campo	Truth-Seeking Umbrella
+sin campo	Truth-Seeking: Pure Shadow
+sin campo	Truth-Seeking: Saving Light
+sin campo	Truth-Seeking: Sever
+sin campo	Truth-Seeking: Shining Deity
+sin campo	Tsuchigumo Style: Forbidden Life Technique Release: Creation of Heaven and Earth
+sin campo	Tsukuyomi
+sin campo	Tsukuyomi Mode
+sin campo	Turbulent Four Seasons
+sin campo	Twin Fangs Slash
+sin campo	Twin Metal Rods Shootdown
+sin campo	Twin Pole Heavely Drop
+sin campo	Twin Rising Dragons: Second Scroll
+sin campo	Twin Swallow Cut
+sin campo	Twin Swift Rasengan
+sin campo	Twinkling Maiden's Heart
+sin campo	Twinsword Technique: Crushing Hammer
+sin campo	Twinsword Technique: Cut to Pieces
+sin campo	Twisted Truth-Seeking
+sin campo	Two Calm Kusanagi
+sin campo	Two Lights Beams of Kumogakure
+sin campo	Two Rays of Light Among the Clouds
+sin campo	Two-Tailed Cat Flame Incineration Slash
+sin campo	Two-Tails Exploding Orbs
+sin campo	Typhoon Flame Formation
+sin campo	Typhoon Impact
+sin campo	Typhoon Rotating
+sin campo	Typhoon Water Vortex Technique
+sin campo	Uchiha Blaze Sword: Fire Possession
+sin campo	Uchiha Cherry Blossom Thunderclap
+sin campo	Uchiha Family: Trinity Technique
+sin campo	Uchiha Flame Formation
+sin campo	Uchiha Imprisonment Sealing
+sin campo	Uchiha Return
+sin campo	Uchiha Shuriken Formation: Spring Lightning
+sin campo	Uchiha Shurikenjutsu: Spring Storm
+sin campo	Uchiha Style Blade Technique: Hagoromo
+sin campo	Uchiha Style Kenjutsu
+sin campo	Uchiha Style Shurikenjutsu: "Lightning": Triple
+sin campo	Uchiha Style Shurikenjutsu: Hazy Wheel
+sin campo	Uchiha Style: Dance of the Sun Halo
+sin campo	Uchiha Style: Dance of the Sun Halo – Flame Formation
+sin campo	Uchiha Style: Four Directions Slash
+sin campo	Ukon's Mad Dance
+sin campo	Ultimate Art (game)
+sin campo	Ultimate Death Beyond Terror
+sin campo	Ultimate Poison Scattering
+sin campo	Ultimate Reverse Lotus
+sin campo	Ultimate Summoning Beast's Genjutsu
+sin campo	Ultimately Hard Absolute Attack: Spear of Shukaku
+sin campo	Ultimately Hard Absolute Defence: Shield of Shukaku
+sin campo	Ultra-Big Ball Rasengan
+sin campo	Ultra-Big Ball Rasengan: Heaven Destruction
+sin campo	Ultra-Fast Regeneration Technique
+sin campo	Ultra-Many Spiralling Serial Spheres
+sin campo	Ultra-Viscous Slime Battering Ram
+sin campo	Umbrella Shock Wave
+sin campo	Uncontrollable Power
+sin campo	Unite
+sin campo	Unknown Ability
+sin campo	Unsealing Technique
+sin campo	Unsealing Technique: Paper Snowstorm
+sin campo	Unsealing Technique: Segmented Iron Dome
+sin campo	Unsealing Technique: Shuriken
+sin campo	Unstoppable Blade Shuriken
+sin campo	Uzumaki Formation
+sin campo	Uzumaki Twin Striking Palms
+sin campo	Vacuum Sword
+sin campo	Vanishing Facial Copy Technique
+sin campo	Vanishing Many Spiralling Serial Spheres
+sin campo	Vanishing Rasengan
+sin campo	Vanishing Rasengan: Waxing and Waning
+sin campo	Very Hiden: Venomous Insect Venom
+sin campo	Veteran Taijutsu
+sin campo	Violent Arm
+sin campo	Violent Headspinner
+sin campo	Violent Stabbing Face Slap
+sin campo	Violent Whirlwind
+sin campo	Violent — Leaf Adamantine-Strength Whirlwind
+sin campo	Viscous Water Mass
+sin campo	Watch Your Steps!
+sin campo	Watchful Eye's Torrent
+sin campo	Water Balloon Technique
+sin campo	Water Characters
+sin campo	Water Clone Combo
+sin campo	Water Droplet Reflection Sight
+sin campo	Water Flow Sensing Technique
+sin campo	Water Gun Technique
+sin campo	Water Gun Technique: One-Hand Magnum
+sin campo	Water Gun Technique: Two-Handed Magnum
+sin campo	Water Gun: Quick Shot
+sin campo	Water Gun: Two Guns
+sin campo	Water Mirror Colliding Bullets
+sin campo	Water Needle
+sin campo	Water Palm Blade
+sin campo	Water Pillar Thrust
+sin campo	Water Prison Shark Dance Technique
+sin campo	Water Release Bullet: Orca
+sin campo	Water Release: Angry Bitter Rain
+sin campo	Water Release: Archerfish
+sin campo	Water Release: Azure Dragon Palm
+sin campo	Water Release: Blood Conversion Technique
+sin campo	Water Release: Bubbles Technique
+sin campo	Water Release: Bubbles Technique — Broad Defence
+sin campo	Water Release: Bubbles Technique — Combo
+sin campo	Water Release: Bubbles Technique — Drift
+sin campo	Water Release: Bubbles Technique — Galaxy
+sin campo	Water Release: Bubbles Technique — Great River
+sin campo	Water Release: Bubbles Technique — Mountain Wind
+sin campo	Water Release: Bubbles Technique — Ripples
+sin campo	Water Release: Bubbles Technique — Rise
+sin campo	Water Release: Bubbles Technique — Twist
+sin campo	Water Release: Bubbles Technique — Wrap
+sin campo	Water Release: Drizzle
+sin campo	Water Release: Droplet Spear
+sin campo	Water Release: Five Gluttonous Sharks
+sin campo	Water Release: Great Gunshot
+sin campo	Water Release: Great Water Arm Technique: Half-Moon Cut
+sin campo	Water Release: Great Water Drill
+sin campo	Water Release: Great Water Leg Technique
+sin campo	Water Release: Great Water Mass Bullet
+sin campo	Water Release: Great Whirlpool Enfolding Technique
+sin campo	Water Release: Hard Whirlpool Water Blade
+sin campo	Water Release: Hiding in Rain Technique
+sin campo	Water Release: Hiding in Water Technique
+sin campo	Water Release: Hydrification Exploding Funeral Technique
+sin campo	Water Release: Infinite Sharks
+sin campo	Water Release: Jadeite
+sin campo	Water Release: Large Projectile
+sin campo	Water Release: Lotus Light Rupture
+sin campo	Water Release: Mouth Shot
+sin campo	Water Release: Multiple Water Spirit Wave
+sin campo	Water Release: Pillar Encirclement
+sin campo	Water Release: Raging Jellyfish
+sin campo	Water Release: Rampaging Water
+sin campo	Water Release: Rapid Thunder Whip Technique
+sin campo	Water Release: Running Water Spear
+sin campo	Water Release: Running Water Whip
+sin campo	Water Release: Scattering Bullets Technique
+sin campo	Water Release: Submerged Shark Scraping Destruction
+sin campo	Water Release: Surging Sea
+sin campo	Water Release: Tate Eboshi
+sin campo	Water Release: Torrent Bullet
+sin campo	Water Release: Water Armour
+sin campo	Water Release: Water Blade Technique
+sin campo	Water Release: Water Bowl
+sin campo	Water Release: Water Current Bridge
+sin campo	Water Release: Water Dragon Shot
+sin campo	Water Release: Water Dragon Triple Step Technique
+sin campo	Water Release: Water Dragon Whirlpool Technique
+sin campo	Water Release: Water Forge Technique
+sin campo	Water Release: Water Lock Technique
+sin campo	Water Release: Water Mass Crumbling Bullet
+sin campo	Water Release: Water Mirror Technique
+sin campo	Water Release: Water Palm Wave
+sin campo	Water Release: Water Pillar
+sin campo	Water Release: Water Pillar Method Attack
+sin campo	Water Release: Water Quaking Pillar
+sin campo	Water Release: Water Scales
+sin campo	Water Release: Water Severing Slash
+sin campo	Water Release: Water Shark Blade
+sin campo	Water Release: Water Shark Breakthrough
+sin campo	Water Release: Water Shark Shot Technique
+sin campo	Water Release: Water Shark Wild Sphere Technique
+sin campo	Water Release: Water Shield
+sin campo	Water Release: Water Shuriken
+sin campo	Water Release: Water Spirit Wave
+sin campo	Water Release: Water Spring Rush
+sin campo	Water Release: Water Weapons
+sin campo	Water Release: Waterfall Prison
+sin campo	Water Release: Wild Bubble Wave
+sin campo	Water Replacement
+sin campo	Water Retain
+sin campo	Water Surface Walking Practice
+sin campo	Water Vortex Thunderclap
+sin campo	Waterfall Binding Sand
+sin campo	Wave Break
+sin campo	Wave Transmission Technique
+sin campo	Waving Pursuit Sand
+sin campo	Waving Sand Waterfall Spread
+sin campo	Weapon Reverse Control Technique
+sin campo	Weather Manipulation
+sin campo	Whac-A-Mole Technique
+sin campo	Whip of Love
+sin campo	Whirling Snake Tail
+sin campo	Whirlwind Drop
+sin campo	Whirlwind Gun
+sin campo	Whirlwind Pinching Wall
+sin campo	Whirlwind Sweep
+sin campo	Whirlwind Wild Strike
+sin campo	Whirlwind of Feet
+sin campo	White Haze Heavenly Dance
+sin campo	White Light Blade
+sin campo	White Secret Technique Secret Art: Collection of Illusions
+sin campo	White Secret Technique: The Chikamatsu Collection of Ten Puppets
+sin campo	White Secret Technique: The Chikamatsu Collection of Ten Puppets: Earth Attack
+sin campo	White Secret Technique: The Chikamatsu Collection of Ten Puppets: Heaven Attack
+sin campo	White Snake
+sin campo	White Snake Charmer Technique
+sin campo	White Snake Possession
+sin campo	White Spirit Release
+sin campo	White: Assimilation: Poison Mist
+sin campo	Whole Body One Shot
+sin campo	Wicked Gong Mouth
+sin campo	Wicked Tongue Combo
+sin campo	Wide Healing
+sin campo	Wide Range Bombing
+sin campo	Wild Boar Spin
+sin campo	Wild Body Strike
+sin campo	Wild Dance
+sin campo	Wild Serpent
+sin campo	Wild Shuriken Dance
+sin campo	Will of Fire: Traditions
+sin campo	Willow
+sin campo	Wind Cutter Technique
+sin campo	Wind Cyclone of Lightning
+sin campo	Wind Demon Rotating Special Attack Bullet
+sin campo	Wind Demon Special Attack Bullet
+sin campo	Wind Demon Special Attack Transformation
+sin campo	Wind Dust Violent Wave
+sin campo	Wind God and Thunder God Technique
+sin campo	Wind Release Trap
+sin campo	Wind Release: Bursting Compressed Air
+sin campo	Wind Release: Cast Net
+sin campo	Wind Release: Dragon Blade Rasengan
+sin campo	Wind Release: Drilling Air Bullet
+sin campo	Wind Release: Drilling Air Bullet Pellet
+sin campo	Wind Release: Flag Current
+sin campo	Wind Release: Flashing Fireworks
+sin campo	Wind Release: Great Cast Net
+sin campo	Wind Release: Great Explosion Flame
+sin campo	Wind Release: Great Sickle Weasel Technique
+sin campo	Wind Release: Great Slashing Tornado
+sin campo	Wind Release: Great Task of the Dragon
+sin campo	Wind Release: Great Wind Mask
+sin campo	Wind Release: Great Wind Protective Wall
+sin campo	Wind Release: Heaven and Earth Net
+sin campo	Wind Release: Infinite Sand Cloud — Great Breakthrough
+sin campo	Wind Release: Multi-Layered Gale
+sin campo	Wind Release: Passing Typhoon
+sin campo	Wind Release: Rasengan
+sin campo	Wind Release: Rasenshuriken
+sin campo	Wind Release: Repeated Rasenshuriken
+sin campo	Wind Release: Rotating Shuriken
+sin campo	Wind Release: Shakujō Twister
+sin campo	Wind Release: Spiralling Barrier
+sin campo	Wind Release: Spiralling Wind Ball
+sin campo	Wind Release: Sword of the Wind Count
+sin campo	Wind Release: Toad Gun
+sin campo	Wind Release: Ultra-Big Ball Rasenshuriken
+sin campo	Wind Release: Vacuum Blade
+sin campo	Wind Release: Vacuum Gale: Single
+sin campo	Wind Return
+sin campo	Wind Spider Technique
+sin campo	Wind Water Wild Wave Technique
+sin campo	Wind Waves
+sin campo	Wind and Lightning Release: Typhoon Lightning Spiral
+sin campo	Windmill
+sin campo	Windmill (Hanabi)
+sin campo	Windmill Throw
+sin campo	Wing Beheading
+sin campo	Wing Rotation
+sin campo	Wisdom Wolf Decay
+sin campo	Wolf Fang Punishing Drill
+sin campo	Wolf Fang Rising Fist
+sin campo	Wolf River
+sin campo	Wood Clone: Kick
+sin campo	Wood Pillar Climb
+sin campo	Wood Pillar Sky Kick
+sin campo	Wood Pillar Spin Kick
+sin campo	Wood Release: Adamantine Beckoning Tree
+sin campo	Wood Release: Adamantine Fist
+sin campo	Wood Release: All Creation
+sin campo	Wood Release: Beams
+sin campo	Wood Release: Circular Pillar Prison Technique
+sin campo	Wood Release: Complete Capture
+sin campo	Wood Release: Cypress Nail
+sin campo	Wood Release: Firmament Splinter
+sin campo	Wood Release: Foo Dog Heads
+sin campo	Wood Release: Great Spear Tree
+sin campo	Wood Release: Great Tree Crumbling Attack
+sin campo	Wood Release: Great Tree Roaring Nativity
+sin campo	Wood Release: Great Wooden Mallet
+sin campo	Wood Release: Hand Tool Manipulation
+sin campo	Wood Release: Hōbi Technique
+sin campo	Wood Release: Kakashi
+sin campo	Wood Release: Nativity of Trees
+sin campo	Wood Release: Pillar Crush
+sin campo	Wood Release: Revolt of Hell
+sin campo	Wood Release: Ruptured Earth
+sin campo	Wood Release: Thousand Core Piercing Technique
+sin campo	Wood Release: Tree of Flight
+sin campo	Wood Release: Wild Picket Technique
+sin campo	Wood Release: Wood Fetters Technique
+sin campo	Wood Release: Wood Spikes Ring
+sin campo	Wood Release: Wooden Mallet
+sin campo	Wood Release: Wooden Spear Heavenly Tear
+sin campo	Wood Stab Palm
+sin campo	Wrapping Flame Cat Fire
+sin campo	Yachihoko
+sin campo	Yachihoko no Kami
+sin campo	Yakusaikazuchinokami
+sin campo	Yasaka Magatama
+sin campo	Yasaka Magatama: Tailed Beast Noka
+sin campo	Yellow Flash (Naruto)
+sin campo	Yellow Flash (jutsu)
+sin campo	Yellow Flash Rasengan
+sin campo	Yin Healing Wound Destruction
+sin campo	Yin Seal: Release
+sin campo	Yin–Yang Release (jutsu)
+sin campo	Yomito's Transformation Technique
+sin campo	Yomotsu Hirasaka
+sin campo	Yosaku Cut
+sin campo	You Won't Get Away!
+sin campo	Young Lightning
+sin campo	Young Spirited Embrace of Youth
+sin campo	Youth Full Power
+sin campo	Youth Leaf Lotus Attack
+sin campo	Youth Roar
+sin campo	Zelkova
+sin campo	Zero-Tails Sealing Technique
+sin campo	Zeus
+sin campo	Ōdachi Mow Down
+sin campo	Ōhirume
+sin campo	Ōtsutsuki Teleportation

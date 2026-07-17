@@ -11,6 +11,13 @@ const TARGET_PER_CLASS = 150;
 /** Segundos de captura de transiciones por tanda. */
 const NULL_BURST_S = 20;
 
+/** Estado del entrenamiento que el panel muestra; el worker vive en App. */
+export type TrainUi =
+  | { phase: "idle" }
+  | { phase: "training"; epoch: number; epochs: number; valAcc: number }
+  | { phase: "done"; valAccuracy: number; notes: string[] }
+  | { phase: "error"; message: string };
+
 interface Props {
   latest: React.RefObject<HandLandmarkerResult | null>;
   videoRef: React.RefObject<HTMLVideoElement | null>;
@@ -18,7 +25,7 @@ interface Props {
   onAdd: (rows: SampleRecord[]) => void;
   onClear: () => void;
   onTrain: () => void;
-  training: boolean;
+  train: TrainUi;
   onClose: () => void;
 }
 
@@ -38,7 +45,8 @@ const COUNTDOWN_S = 3;
 /** Duración de una tanda de un sello, si no se llega antes a TARGET_PER_CLASS. */
 const SEAL_BURST_MS = 8000;
 
-export function TrainPanel({ latest, videoRef, rows, onAdd, onClear, onTrain, training, onClose }: Props) {
+export function TrainPanel({ latest, videoRef, rows, onAdd, onClear, onTrain, train, onClose }: Props) {
+  const training = train.phase === "training";
   const [capture, setCapture] = useState<Capture>({ kind: "idle" });
   const buffer = useRef<SampleRecord[]>([]);
   const deadline = useRef(0);
@@ -169,6 +177,24 @@ export function TrainPanel({ latest, videoRef, rows, onAdd, onClear, onTrain, tr
           Faltan muestras: mínimo 30 por sello y 100 de transiciones.
         </p>
       )}
+
+      {train.phase === "training" && (
+        <div className="train__progress">
+          época {train.epoch}/{train.epochs} — validación {(train.valAcc * 100).toFixed(1)}%
+          <span className="train__bar train__bar--wide">
+            <span style={{ width: `${(train.epoch / train.epochs) * 100}%` }} />
+          </span>
+        </div>
+      )}
+      {train.phase === "done" && (
+        <div className="train__result">
+          <strong>Modelo entrenado: {(train.valAccuracy * 100).toFixed(1)}% en validación</strong>
+          {train.notes.map((n, i) => (
+            <div key={i} className="train__note">{n}</div>
+          ))}
+        </div>
+      )}
+      {train.phase === "error" && <div className="train__result train__result--err">{train.message}</div>}
     </div>
   );
 }
